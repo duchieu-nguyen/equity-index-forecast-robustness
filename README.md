@@ -14,7 +14,7 @@ python verify.py
 
 This offline check uses only the Python standard library. It takes no market data, network access or GPU. Run it before editing the files, as the first step verifies their checksums.
 
-The script checks selected scores, recomputes the winners of 20 neural searches from 600 candidate records, checks Russell 2000 regime counts and reviews adjusted portfolio results. Each successful check prints `PASS`. To estimate the models and recompute the tests from daily data, follow the [replication guide](REPLICATION.md).
+The script checks selected scores, recomputes the winners of 20 neural searches from 600 candidate records, checks Russell 2000 regime counts and reviews adjusted portfolio results. Each successful check prints `PASS`. To estimate the models and recompute the tests from daily data, follow the [replication guide](docs/replication.md).
 
 ## Research questions
 
@@ -31,16 +31,27 @@ The study compares ARIMA, Ridge, SVR, XGBoost, LSTM, TCN, Transformer and TSMixe
 | Analysis | Where to start |
 | --- | --- |
 | Compare a single fit with the distribution across seeds | [Reference scores](evidence/baseline/reference/reference_accuracy.csv) · [Seed summaries](evidence/baseline/multiseed/seed_summary.csv) |
-| Inspect how scoring candidates across three seeds changed 17 of 20 neural selections | [Candidate records](evidence/extensions/candidates.json) · [S&P 500 comparison](evidence/extensions/A_vs_V3.csv) |
-| Compare indices on the same dates | [Russell 2000 versus S&P 500](evidence/extensions/Russell_vs_SP500.csv) · [Regime counts](evidence/extensions/russell_regimes.csv) |
+| Inspect how scoring candidates across three seeds changed 17 of 20 neural selections | [Candidate records](evidence/extensions/sp500_reselection/candidates.json) · [S&P 500 comparison](evidence/extensions/reselection_vs_baseline.csv) |
+| Compare indices on the same dates | [Russell 2000 versus S&P 500](evidence/extensions/russell_vs_sp500.csv) · [Regime counts](evidence/extensions/russell2000/russell_regimes.csv) |
 | Examine portfolio outcomes and statistical uncertainty | [Certainty-equivalent differences](evidence/inference/delta_cer_holm.csv) · [Block-length sensitivity](evidence/inference/mcs_block_sensitivity.csv) |
 
-The [evidence map](EVIDENCE.md) matches manuscript tables and figures to files and explains the units. The mean score across fits differs from the score of an ensemble that averages predictions before evaluation.
+The [evidence map](docs/evidence.md) matches manuscript tables and figures to files and explains the units. The mean score across fits differs from the score of an ensemble that averages predictions before evaluation.
+
+## Repository layout
+
+| Directory | Contents |
+| --- | --- |
+| [docs](docs/) | Data sources, replication steps and the map from paper tables to result files |
+| [src](src/) | Preprocessing for each index, training, evaluation, sensitivity analysis, inference and extensions |
+| [configs](configs/) | Experiment settings and frozen design records |
+| [environments](environments/) | Dependencies, software versions and input checksums |
+| [evidence](evidence/) | Model scores, portfolio results, statistical tests, figures and LaTeX tables |
+| [tests](tests/) | Checks organised by the corresponding source module |
 
 ## Reproduce the study
 
-1. Obtain the series listed in [Data and provenance](DATA.md) and prepare the common forecast calendar.
-2. Review the [recorded environments](environments/recorded.json) and follow the [replication guide](REPLICATION.md) for the reference run, sensitivity checks and matched-index experiments.
+1. Obtain the series listed in [Data and provenance](docs/data.md) and prepare the common forecast calendar.
+2. Review the [recorded environments](environments/recorded.json) and follow the [replication guide](docs/replication.md) for the reference run, sensitivity checks and matched-index experiments.
 3. Compare newly generated outputs with the archived [evidence](evidence/). The [source code](src/), [configurations](configs/) and [tests](tests/) document the implementation.
 
 The public package excludes raw market data, dated prediction stores, training checkpoints, local logs and submission files. Access to third-party data is subject to the providers’ terms.

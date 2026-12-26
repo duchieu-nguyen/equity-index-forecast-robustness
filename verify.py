@@ -18,7 +18,7 @@ def score(path,model,h,metric='oos_r2',**kw):
 def same(a,b):
     check(math.isclose(a,b,abs_tol=0.0051),(a,b))
 def verify():
-    budget=rows('neural_budget.csv')
+    budget=rows('training/neural_budget.csv')
     for r in budget:
         check(sum(int(r[c]) for c in ['candidates','outer_validation','holdout','other_refits'])==int(r['total']),r)
     check(sum(int(r['total']) for r in budget)==8914,'Neural fits')
@@ -29,16 +29,16 @@ def verify():
     check(len(rows(base))==40 and all(int(r['n'])==1362 for r in rows(base)),'Reference coverage')
     a=score(base,'TSMixer','60D')
     b=score('baseline/multiseed/seed_summary.csv','TSMixer','60D','mean_oos_r2')
-    c=score('extensions/A/multi_seed_aggregate_metrics.csv','TSMixer','60',estimand='mean')
+    c=score('extensions/sp500_reselection/multi_seed_aggregate_metrics.csv','TSMixer','60',estimand='mean')
     for got,want in zip([a,b,c],[7.59,-36.77,-12.49]):
         same(got,want)
     print(f'PASS  TSMixer 60D (%): reference {a:.2f}, mean {b:.2f}, reselected mean {c:.2f}')
     orig=score(base,'SVR','5D')
-    new=score('svr_tolerance_v3/retuned/evaluation/reference/reference_accuracy.csv','SVR','5D')
-    rut=score('extensions/B/multi_seed_aggregate_metrics.csv','SVR','5',estimand='reference')
+    new=score('sensitivity/svr_tolerance/retuned/evaluation/reference/reference_accuracy.csv','SVR','5D')
+    rut=score('extensions/russell2000/multi_seed_aggregate_metrics.csv','SVR','5',estimand='reference')
     same(orig,-38.96);same(new,1.445);same(rut-orig,39.13)
     print(f'PASS  SVR 5D (%): original {orig:.3f}, retuned {new:.3f}, Russell {rut:.3f}')
-    pools=read(E/'extensions/candidates.json')
+    pools=read(E/'extensions/sp500_reselection/candidates.json')
     check(len(pools)==20,'Candidate pools')
     switches=0
     for key,pool in pools.items():
@@ -48,8 +48,8 @@ def verify():
         switches+=min(pool,key=lambda r:(r['rmse'],r['trial']))['trial']!=min(pool,key=lambda r:(r['mean_rmse'],r['trial']))['trial']
     check(switches==17,'Selection switches')
     print('PASS  Recomputed 600 candidate means and 17/20 selection switches')
-    d=rows('extensions/B/h2_h3.csv')
-    for r in rows('extensions/russell_regimes.csv'):
+    d=rows('extensions/russell2000/h2_h3.csv')
+    for r in rows('extensions/russell2000/russell_regimes.csv'):
         check(sum(int(r[c]) for c in ['low','normal','high'])==1362,r)
         tests=[t for t in d if t['regime']==r['regime'] and t['test']=='interaction' and t['estimand']=='mean' and t['method']=='stationary' and int(t['width'])==60]
         check(len(tests)==8,r)
@@ -59,7 +59,7 @@ def verify():
             check((r['low'],r['runs'],sum(v<.05 for v in p))==('26','5',5),r)
     print('PASS  Russell primary state counts and test coverage')
     n=0
-    for name in ['inference/delta_cer_holm.csv','extensions/A/cer_price_and_cash.csv','extensions/B/cer_price_and_cash.csv']:
+    for name in ['inference/delta_cer_holm.csv','extensions/sp500_reselection/cer_price_and_cash.csv','extensions/russell2000/cer_price_and_cash.csv']:
         for row in rows(name):
             n+=1
             check(not(float(row['delta_pp'])>0 and float(row['holm_p'])<.05),name)
