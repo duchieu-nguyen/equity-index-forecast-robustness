@@ -1,0 +1,130 @@
+# Statistical Evaluation Pipeline V3 - Production Configuration
+# Strictly decoupled from Training Pipeline V3 (consumes exported Parquet/CSV artifacts only).
+mode: production
+schema_version: "1.0"
+input_format: v3_parquet
+
+paths:
+  input_dir: results/training_v3
+  predictions_dir: results/training_v3/predictions
+  manifests_dir: results/training_v3/manifests
+  training_audit_dir: results/training_v3/audit
+  training_config_dir: results/training_v3/configurations
+  output_dir: results/evaluation_v3
+
+research_design:
+  models:
+    - ARIMA
+    - Ridge
+    - SVR
+    - XGBoost
+    - LSTM
+    - Transformer
+    - TCN
+    - TSMixer
+  conventional_models:
+    - ARIMA
+    - Ridge
+    - SVR
+    - XGBoost
+  neural_models:
+    - LSTM
+    - Transformer
+    - TCN
+    - TSMixer
+  horizons:
+    - 1D
+    - 5D
+    - 20D
+    - 60D
+    - 120D
+  horizon_days:
+    1D: 1
+    5D: 5
+    20D: 20
+    60D: 60
+    120D: 120
+  reference_seed: 42
+  neural_seeds: [42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+  primary_benchmark: Fixed_Purged_HM
+  expected_holdout_origins: 1362
+  expected_validation_origins: 1360
+  expected_candidate_holdout_rows: 299640
+  alpha: 0.05
+
+inference:
+  pvalue_convention: finite_mc  # finite_mc: (exceedances + 1)/(B + 1); legacy: exceedances/B
+  hac_bandwidth_baseline: 20
+  hac_bandwidths_sensitivity: [5, 20, 60, 119]
+  h1_bootstrap:
+    n_boot: 4999
+    baseline_block_length: 60
+    block_lengths: [20, 40, 60, 80, 120]
+    seed: 20260401
+    batch_size: 256
+    resample_denominator_sensitivity: true
+  h2_regimes:
+    baseline_col: regime_20_33_67
+    all_regime_cols:
+      - regime_20_33_67
+      - regime_10_33_67
+      - regime_60_33_67
+      - regime_20_25_75
+      - regime_20_20_80
+    include_horizon_lag_sensitivity: true
+  h3_blocks:
+    validation_blocks: ["2015-2016", "2017-2018", "2019-2020"]
+    holdout_blocks: ["2021-2022", "2023-2024", "2025-2026"]
+    excluded_holdout_blocks: ["2020-11-12"]
+  h3_fluctuation:
+    window_size: 252
+    baseline_n_boot: 4999
+    legacy_n_boot: 500
+    n_boot_sensitivity: [500, 1999, 4999]
+    baseline_block_length: 60
+    block_lengths: [60, 120]
+    seed: 20260402
+    batch_size: 256
+  dm_test:
+    bartlett_fallback_sensitivity: true
+  excess_da:
+    extra_bandwidth_sensitivity: [20]
+
+multiseed:
+  enabled: true
+  full_sensitivity_all_seeds: false
+  include_seed_ensemble_strategy: true
+
+ablation:
+  models: [Ridge, XGBoost, LSTM]
+  reference_seed: 42
+  full_feature_set: Full_Model
+
+benchmarks:
+  all_benchmarks:
+    - Fixed_Purged_HM
+    - Zero_Return
+    - Expanding_HM
+    - Expanding_HM_NonOverlapping
+    - Rolling_HM_60
+    - Rolling_HM_120
+    - Rolling_HM_252
+    - Direct_AR1
+    - Iterated_Daily_AR1
+    - AR2
+    - ARp_BIC
+    - OLS_Return_lag_1
+    - OLS_VIXCLS
+    - Regime_Conditional_Mean
+
+non_overlapping:
+  enabled: true
+  small_sample_threshold: 25
+
+reporting:
+  generate_tables: true
+  generate_figures: true
+  figure_dpi: 300
+  figure_formats: [pdf, png, svg]
+  strict_validation: true
+

@@ -1,0 +1,9 @@
+model,reference_stat,reference_raw_p,reference_holm_p,reference_holm_reject,n_valid_seed_tests,n_holm_rejections,rejection_frequency,median_holm_p_descriptive_only,stat_min,stat_median,stat_max,diagnostic_note
+ARIMA,14.554429788692701,0.099,0.6930000000000001,False,10,0,0.0,0.6930000000000001,14.554429788692701,14.554429788692701,14.554429788692701,conditional_robustness_diagnostic_NOT_independent_datasets
+Ridge,5.561630139668646,0.4946,1.0,False,10,0,0.0,1.0,5.561630139668646,5.561630139668646,5.561630139668646,conditional_robustness_diagnostic_NOT_independent_datasets
+SVR,49.35848743752741,0.0008,0.0064,True,10,10,1.0,0.0064,49.35848743752741,49.35848743752741,49.35848743752741,conditional_robustness_diagnostic_NOT_independent_datasets
+XGBoost,6.216968096147793,0.6024,1.0,False,10,0,0.0,1.0,6.216968096147793,6.216968096147793,6.216968096147793,conditional_robustness_diagnostic_NOT_independent_datasets
+LSTM,3.887358854347795,0.5386,1.0,False,10,0,0.0,1.0,2.3347432130472536,3.949747192298191,5.983890572780066,conditional_robustness_diagnostic_NOT_independent_datasets
+Transformer,9.688395072929506,0.3142,1.0,False,10,1,0.1,0.9784999999999999,3.230884275170223,9.179918862596887,37.91178899580276,conditional_robustness_diagnostic_NOT_independent_datasets
+TCN,2.7584516827448535,0.7596,1.0,False,10,0,0.0,1.0,0.4424766809883713,2.9774834021641077,13.233253618079537,conditional_robustness_diagnostic_NOT_independent_datasets
+TSMixer,2.2558125627178924,0.8204,1.0,False,10,0,0.0,1.0,2.2558125627178924,10.033017341017457,27.2311092956892,conditional_robustness_diagnostic_NOT_independent_datasets

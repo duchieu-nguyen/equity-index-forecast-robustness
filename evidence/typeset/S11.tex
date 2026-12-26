@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Dispersion across starting offsets at the two longest horizons (\%).}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+Model & H & Min & Median & Max & Mean & Pooled \\
+\colrule
+ARIMA & 60D & $-28.422$ & $-3.492$ & $21.819$ & $-3.734$ & $-6.238$ \\
+Ridge & 60D & $-24.041$ & $1.322$ & $12.241$ & $1.118$ & $0.906$ \\
+SVR & 60D & $-2.439$ & $3.866$ & $13.419$ & $4.533$ & $4.639$ \\
+XGBoost & 60D & $0.068$ & $0.111$ & $0.212$ & $0.126$ & $0.119$ \\
+LSTM & 60D & $-11.835$ & $-0.736$ & $8.868$ & $-1.275$ & $-1.201$ \\
+Transformer & 60D & $-122.558$ & $-58.630$ & $14.798$ & $-57.256$ & $-51.027$ \\
+TCN & 60D & $-30.176$ & $-2.436$ & $17.287$ & $-3.500$ & $-2.483$ \\
+TSMixer & 60D & $-12.167$ & $6.764$ & $30.713$ & $7.160$ & $7.592$ \\
+ARIMA & 120D & $-28.080$ & $4.403$ & $30.084$ & $2.753$ & $-1.449$ \\
+Ridge & 120D & $-38.577$ & $-6.982$ & $20.330$ & $-6.550$ & $-4.947$ \\
+SVR & 120D & $-111.844$ & $-21.432$ & $31.847$ & $-26.982$ & $-19.097$ \\
+XGBoost & 120D & $0.018$ & $0.037$ & $0.080$ & $0.040$ & $0.035$ \\
+LSTM & 120D & $-17.937$ & $-0.491$ & $8.179$ & $-2.022$ & $-0.640$ \\
+Transformer & 120D & $-235.496$ & $-27.250$ & $36.144$ & $-37.097$ & $-29.807$ \\
+TCN & 120D & $-17.283$ & $0.358$ & $17.213$ & $0.420$ & $1.150$ \\
+TSMixer & 120D & $-53.877$ & $-4.853$ & $10.073$ & $-8.127$ & $-4.855$ \\
+\botrule
+\end{tabular*}}
+\label{tab:vS11}
+\begin{tabnote}
+Each 60D offset uses 22 or 23 forecasts and each 120D offset uses 11 or 12. Mean weights offsets equally. Pooled weights offsets by accumulated squared HM error and reproduces the full score in table~\ref{tab:v4}.
+\end{tabnote}
+\end{table}

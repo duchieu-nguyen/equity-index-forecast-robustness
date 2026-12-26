@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering
+\setlength{\tabcolsep}{2.5pt}
+\tbl{Allocation, risk and performance for selected comparisons.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+Fit & $h$ & Strategy & Weight & Return & Vol. & MDD & CER & Sharpe \\
+\colrule
+Fixed & 60 & Buy-and-hold & $100.00$ & $14.38$ & $16.02$ & $-26.73$ & $7.96$ & $0.90$ \\
+Fixed & 60 & Volatility target & $70.52$ & $8.57$ & $10.12$ & $-14.90$ & $6.01$ & $0.85$ \\
+Fixed & 60 & Moving average & $78.56$ & $10.02$ & $11.07$ & $-23.03$ & $6.95$ & $0.90$ \\
+Fixed & 60 & HM & $69.70$ & $8.87$ & $10.96$ & $-16.04$ & $5.87$ & $0.81$ \\
+Fixed & 60 & TSMixer & $59.06$ & $9.24$ & $8.57$ & $-8.96$ & $7.41$ & $1.08$ \\
+Fixed & 60 & TSMixer mean & $56.84$ & $6.53$ & $9.03$ & $-13.20$ & $4.49$ & $0.72$ \\
+Annual & 60 & HM & $70.86$ & $8.81$ & $11.30$ & $-17.12$ & $5.62$ & $0.78$ \\
+Annual & 60 & TSMixer & $62.03$ & $9.21$ & $9.32$ & $-10.70$ & $7.04$ & $0.99$ \\
+Annual & 60 & TSMixer mean & $57.54$ & $6.96$ & $9.35$ & $-13.27$ & $4.77$ & $0.74$ \\
+Fixed & 5 & HM & $71.09$ & $8.62$ & $10.21$ & $-13.20$ & $6.01$ & $0.84$ \\
+Fixed & 5 & Transformer & $55.83$ & $8.23$ & $11.46$ & $-23.52$ & $4.95$ & $0.72$ \\
+Fixed & 5 & SVR & $7.43$ & $1.60$ & $3.19$ & $-5.81$ & $1.34$ & $0.50$ \\
+Annual & 5 & HM & $72.91$ & $8.63$ & $10.56$ & $-14.43$ & $5.84$ & $0.82$ \\
+Annual & 5 & Transformer & $78.49$ & $13.17$ & $13.27$ & $-17.73$ & $8.77$ & $0.99$ \\
+Grid $\tau_0$ & 5 & SVR & $86.07$ & $11.00$ & $13.21$ & $-19.72$ & $6.63$ & $0.83$ \\
+Grid $\tau_1$ & 5 & SVR & $86.68$ & $11.06$ & $13.32$ & $-20.13$ & $6.62$ & $0.83$ \\
+\botrule
+\end{tabular*}}
+\label{tab:econ_detail}
+\begin{tabnote}
+Weight is mean equity exposure. Return and volatility are annualised. MDD is the signed maximum drawdown. All except Sharpe and horizon are percentages. The staggered mean--variance rule uses $\gamma=5$ and 10 basis points per trade direction. TSMixer mean uses the average of ten forecasts before allocation. Grid rows use the expanded SVR search. Buy-and-hold, the 10\% volatility target and the 200-session moving average are independent of horizon.
+\end{tabnote}
+\end{table}

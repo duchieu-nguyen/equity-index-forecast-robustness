@@ -1,0 +1,35 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Neural configurations selected in the final validation fold.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+Network & $h$ & Lookback & Structure & Dropout & Rate $\times10^5$ & Batch \\
+\colrule
+LSTM & 1D & 40 & 128/3 & $0.437$ & $1.101$ & 16 \\
+LSTM & 5D & 60 & 32/2 & $0.158$ & $33.543$ & 32 \\
+LSTM & 20D & 20 & 64/3 & $0.269$ & $2.746$ & 32 \\
+LSTM & 60D & 60 & 32/2 & $0.234$ & $1.428$ & 64 \\
+LSTM & 120D & 60 & 32/2 & $0.061$ & $9.780$ & 32 \\
+Transformer & 1D & 10 & 64/4/2/64 & $0.284$ & $1.051$ & 32 \\
+Transformer & 5D & 20 & 32/4/2/64 & $0.287$ & $33.266$ & 64 \\
+Transformer & 20D & 10 & 64/4/1/64 & $0.160$ & $2.173$ & 16 \\
+Transformer & 60D & 10 & 64/2/1/64 & $0.147$ & $6.228$ & 16 \\
+Transformer & 120D & 40 & 32/2/2/64 & $0.246$ & $9.719$ & 64 \\
+TCN & 1D & 60 & 32/4/2 & $0.366$ & $3.761$ & 64 \\
+TCN & 5D & 20 & 32/3/3 & $0.490$ & $11.447$ & 32 \\
+TCN & 20D & 20 & 32/3/5 & $0.434$ & $7.238$ & 16 \\
+TCN & 60D & 20 & 32/2/2 & $0.464$ & $16.713$ & 32 \\
+TCN & 120D & 60 & 64/4/2 & $0.481$ & $3.230$ & 64 \\
+TSMixer & 1D & 10 & 2/64 & $0.132$ & $63.935$ & 32 \\
+TSMixer & 5D & 10 & 2/128 & $0.432$ & $40.427$ & 16 \\
+TSMixer & 20D & 20 & 3/32 & $0.442$ & $1.032$ & 64 \\
+TSMixer & 60D & 20 & 3/64 & $0.168$ & $4.506$ & 64 \\
+TSMixer & 120D & 20 & 4/64 & $0.485$ & $46.226$ & 16 \\
+\botrule
+\end{tabular*}}
+\label{tab:vA3}
+\begin{tabnote}
+Structure lists hidden units/layers for LSTM, width/heads/layers/feedforward width for Transformer, channels/levels/kernel for TCN and blocks/feedforward width for TSMixer. Divide the rate column by $10^5$ for the learning rate.
+\end{tabnote}
+\end{table}

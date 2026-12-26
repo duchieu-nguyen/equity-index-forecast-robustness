@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{H1. Equality of normalised skill across five horizons.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+Model & $W_{20}$ & $L=5$ & 20 & 60 & 119 & MBB & Ratio \\
+\colrule
+ARIMA & $14.55$ & $0.0509$ & $0.0400$ & $0.0029$ & $0.0015$ & $0.6930$ & $0.0742$ \\
+Ridge & $5.56$ & $0.0509$ & $0.9375$ & $1.0000$ & $1.0000$ & $1.0000$ & $0.5202$ \\
+SVR & $49.36$ & $<0.0001$ & $<0.0001$ & $<0.0001$ & $<0.0001$ & $0.0064$ & $0.0032$ \\
+XGBoost & $6.22$ & $0.0930$ & $0.9176$ & $1.0000$ & $0.5919$ & $1.0000$ & $0.5368$ \\
+LSTM & $3.89$ & $0.9249$ & $1.0000$ & $1.0000$ & $1.0000$ & $1.0000$ & $0.5230$ \\
+Transformer & $9.69$ & $0.0006$ & $0.2761$ & $1.0000$ & $1.0000$ & $1.0000$ & $0.2646$ \\
+TCN & $2.76$ & $0.9249$ & $1.0000$ & $1.0000$ & $0.6715$ & $1.0000$ & $0.7602$ \\
+TSMixer & $2.26$ & $0.9249$ & $1.0000$ & $1.0000$ & $1.0000$ & $1.0000$ & $0.8204$ \\
+\botrule
+\end{tabular*}}
+\label{tab:v6}
+\begin{tabnote}
+Four HAC columns and MBB give Holm-adjusted $p$-values across eight models. The moving-block bootstrap uses $L=20$, $b=60$ and $B=4999$. Ratio gives the unadjusted sensitivity $p$-value with resampled HM denominators.
+\end{tabnote}
+\end{table}

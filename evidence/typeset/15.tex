@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Five-session SVR selection in the final development fold.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+$\tau$ & $\gamma$ & $\varepsilon$ & Split 1 & Split 2 & Split 3 & Mean & Best \\
+\colrule
+$10^{-3}$ & $0.001$ & $0.01$ & $734.874$ & $920.532$ & $303.914$ & $653.106$ & No \\
+$10^{-3}$ & $0.100$ & $0.05$ & $741.009$ & $823.597$ & $393.175$ & $652.594$ & Yes \\
+$10^{-5}$ & $0.001$ & $0.01$ & $733.122$ & $914.187$ & $303.899$ & $650.403$ & Yes \\
+$10^{-5}$ & $0.100$ & $0.05$ & $741.596$ & $823.828$ & $393.743$ & $653.056$ & No \\
+\botrule
+\end{tabular*}}
+\label{tab:v15}
+\begin{tabnote}
+Split losses and their arithmetic mean are MSE in decimal return units multiplied by $10^6$. Both candidates use $C=0.1$. Best identifies the minimum over the entire 64-point grid at the indicated tolerance. No holdout result enters this comparison.
+\end{tabnote}
+\end{table}

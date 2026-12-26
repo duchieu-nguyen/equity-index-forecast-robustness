@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\tbl{Observed leaders, simultaneous ranks and model confidence sets.}
+{\footnotesize\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Horizon & Leader & 95\% rank set & Top-one (\%) & MCS size & HM retained \\
+\colrule
+1D & SVR & 1--8 & 80.1 & 8 & Yes \\
+5D & Ridge & 1--6 & 65.3 & 6 & Yes \\
+20D & SVR & 1--8 & 53.7 & 8 & Yes \\
+60D & SVR & 1--7 & 45.0 & 7 & Yes \\
+120D & XGBoost & 1--9 & 31.5 & 9 & Yes \\
+\botrule
+\end{tabular*}}
+\label{v31_ranks}
+\begin{tabnote}
+Mean individual-seed loss, common 60-origin blocks and 9999 draws. Rank sets and $T_R$ MCS include HM among nine candidates. Top-one frequencies rank eight forecasts and describe bootstrap draws. Sets refer to each horizon separately.
+\end{tabnote}
+\end{table}

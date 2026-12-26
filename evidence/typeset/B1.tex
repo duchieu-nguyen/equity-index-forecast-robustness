@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Validation OOS $R^2$ (\%) from pooled walk-forward forecasts.}
+{\small%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Model & 1D & 5D & 20D & 60D & 120D \\
+\colrule
+ARIMA & $1.36$ & $-4.45$ & $-13.91$ & $-27.80$ & $-17.11$ \\
+Ridge & $0.29$ & $-5.80$ & $-11.14$ & $-29.83$ & $-21.73$ \\
+SVR & $-2.45$ & $-5.00$ & $-13.64$ & $-23.41$ & $-15.30$ \\
+XGBoost & $-1.32$ & $-3.23$ & $-15.67$ & $-5.18$ & $-11.73$ \\
+LSTM & $-0.82$ & $-1.35$ & $0.12$ & $1.30$ & $1.29$ \\
+Transformer & $-1.34$ & $-21.97$ & $-15.74$ & $-25.68$ & $-43.91$ \\
+TCN & $-5.89$ & $-6.21$ & $7.59$ & $17.25$ & $3.60$ \\
+TSMixer & $-1.60$ & $-3.97$ & $-5.07$ & $-28.63$ & $-66.66$ \\
+\botrule
+\end{tabular*}}
+\label{tab:app_fold_metrics}
+\begin{tabnote}
+Each cell pools 1360 predictions, with a separate purged HM per fold. The ratio uses sums of squared errors across all five folds.
+\end{tabnote}
+\end{table}

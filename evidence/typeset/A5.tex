@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Checkpoint selection and stopping behaviour across 3340 neural fits.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+Stage & Model & Fits & First & Best & Stop & Max. & Hours \\
+\colrule
+Tuning & LSTM & 750 & 152 & 6.0 & 13.0 & 238 & $2.28$ \\
+Tuning & Transformer & 750 & 3 & 30.0 & 37.0 & 237 & $9.18$ \\
+Tuning & TCN & 750 & 0 & 43.0 & 50.0 & 431 & $46.67$ \\
+Tuning & TSMixer & 750 & 21 & 20.0 & 27.0 & 214 & $13.13$ \\
+Validation & LSTM & 25 & 4 & 5.0 & 12.0 & 45 & $0.07$ \\
+Validation & Transformer & 25 & 0 & 31.0 & 38.0 & 180 & $0.38$ \\
+Validation & TCN & 25 & 0 & 49.0 & 56.0 & 190 & $1.82$ \\
+Validation & TSMixer & 25 & 1 & 19.0 & 26.0 & 128 & $0.41$ \\
+Holdout & LSTM & 50 & 16 & 5.0 & 12.0 & 44 & $0.31$ \\
+Holdout & Transformer & 50 & 0 & 23.0 & 30.0 & 154 & $1.19$ \\
+Holdout & TCN & 50 & 0 & 34.0 & 41.0 & 151 & $1.47$ \\
+Holdout & TSMixer & 50 & 1 & 21.5 & 28.5 & 259 & $1.19$ \\
+Ablation & LSTM & 40 & 9 & 6.5 & 13.5 & 51 & $0.26$ \\
+\botrule
+\end{tabular*}}
+\label{tab:vA5}
+\begin{tabnote}
+First counts best checkpoints at epoch one. Best and Stop are median epochs. Max. is the latest stopping epoch. Hours sum logged fit times across devices, including parallel work. No fit reached 1000 epochs.
+\end{tabnote}
+\end{table}

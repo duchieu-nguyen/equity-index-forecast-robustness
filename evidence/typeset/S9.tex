@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Calendar patterns across the ten separately trained networks per architecture and horizon.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+Model & H & 2021--22 & $+$ & 2023--24 & $+$ & 2025--26 & $+$ & Rej. \\
+\colrule
+LSTM & 60D & $-0.096$ & 3 & $0.078$ & 6 & $0.054$ & 6 & 2 \\
+Transformer & 60D & $-0.775$ & 0 & $-0.380$ & 0 & $0.265$ & 10 & 5 \\
+TCN & 60D & $-0.171$ & 2 & $0.053$ & 7 & $0.287$ & 10 & 3 \\
+TSMixer & 60D & $0.094$ & 6 & $-0.249$ & 0 & $-0.482$ & 1 & 2 \\
+LSTM & 120D & $0.022$ & 6 & $-0.019$ & 4 & $-0.028$ & 3 & 2 \\
+Transformer & 120D & $-0.143$ & 0 & $-0.056$ & 3 & $-0.209$ & 1 & 0 \\
+TCN & 120D & $-0.154$ & 3 & $0.030$ & 6 & $0.134$ & 7 & 6 \\
+TSMixer & 120D & $-0.543$ & 0 & $0.156$ & 10 & $0.270$ & 10 & 10 \\
+\botrule
+\end{tabular*}}
+\label{tab:vS9}
+\begin{tabnote}
+Each period shows median normalised skill followed by the number of positive block means. Rej.\ counts within-horizon Holm rejections of equal block means at $L=20$. Each of the ten panels uses the same 1320 holdout origins.
+\end{tabnote}
+\end{table}

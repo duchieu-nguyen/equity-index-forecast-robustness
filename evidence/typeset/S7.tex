@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Non-overlapping offsets with positive OOS $R^2$.}
+{\small%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Model & 1D & 5D & 20D & 60D & 120D \\
+\colrule
+ARIMA & 0/1 & 0/5 & 0/20 & 26/60 & 79/120 \\
+Ridge & 1/1 & 5/5 & 17/20 & 38/60 & 34/120 \\
+SVR & 1/1 & 0/5 & 20/20 & 56/60 & 26/120 \\
+XGBoost & 1/1 & 3/5 & 13/20 & 60/60 & 120/120 \\
+LSTM & 1/1 & 2/5 & 19/20 & 24/60 & 54/120 \\
+Transformer & 0/1 & 0/5 & 0/20 & 7/60 & 19/120 \\
+TCN & 1/1 & 4/5 & 18/20 & 25/60 & 62/120 \\
+TSMixer & 0/1 & 4/5 & 7/20 & 39/60 & 34/120 \\
+\botrule
+\end{tabular*}}
+\label{tab:vS7}
+\begin{tabnote}
+Numerators count positive scores across the stated offsets. Each 60D subset contains 22 or 23 observations and each 120D subset contains 11 or 12.
+\end{tabnote}
+\end{table}

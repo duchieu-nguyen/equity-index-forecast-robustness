@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Conditional mean coefficients and HAC standard errors at $L=20$.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+Model & H & $\alpha$ & SE & $\beta_L$ & SE & $\beta_H$ & SE \\
+\colrule
+SVR & 1D & $0.0028$ & $0.0036$ & $-0.0037$ & $0.0051$ & $0.0568$ & $0.0506$ \\
+SVR & 5D & $-0.4644$ & $0.0849$ & $-0.1159$ & $0.1309$ & $0.3254$ & $0.1258$ \\
+SVR & 20D & $0.0502$ & $0.0366$ & $-0.0498$ & $0.0385$ & $-0.0241$ & $0.1050$ \\
+SVR & 60D & $0.1342$ & $0.0465$ & $-0.1141$ & $0.0533$ & $-0.1896$ & $0.1128$ \\
+SVR & 120D & $-0.2715$ & $0.0767$ & $0.0349$ & $0.1045$ & $0.2276$ & $0.1458$ \\
+TSMixer & 1D & $-0.0167$ & $0.0106$ & $0.0130$ & $0.0126$ & $0.0218$ & $0.0340$ \\
+TSMixer & 5D & $-0.0040$ & $0.0066$ & $-0.0029$ & $0.0118$ & $0.0197$ & $0.0266$ \\
+TSMixer & 20D & $0.0119$ & $0.0358$ & $-0.0649$ & $0.0380$ & $-0.0256$ & $0.0912$ \\
+TSMixer & 60D & $0.0398$ & $0.0521$ & $0.0039$ & $0.0557$ & $0.1113$ & $0.1897$ \\
+TSMixer & 120D & $0.1245$ & $0.0451$ & $-0.1059$ & $0.0636$ & $-0.4653$ & $0.2349$ \\
+\botrule
+\end{tabular*}}
+\label{tab:vS8}
+\begin{tabnote}
+Each model contributes 15 coefficients. The intercept is the Normal mean. The slopes are Low and High minus Normal on the full-sample scale. The joint test uses the covariance across equations. The archive gives all eight models and all specifications.
+\end{tabnote}
+\end{table}

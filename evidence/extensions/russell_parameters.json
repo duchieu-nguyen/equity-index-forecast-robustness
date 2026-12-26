@@ -1,0 +1,392 @@
+{
+ "ARIMA__120D": {
+  "ARIMA__120D": {
+   "order": [
+    1,
+    0,
+    1
+   ]
+  }
+ },
+ "ARIMA__1D": {
+  "ARIMA__1D": {
+   "order": [
+    0,
+    0,
+    1
+   ]
+  }
+ },
+ "ARIMA__20D": {
+  "ARIMA__20D": {
+   "order": [
+    1,
+    0,
+    1
+   ]
+  }
+ },
+ "ARIMA__5D": {
+  "ARIMA__5D": {
+   "order": [
+    1,
+    0,
+    1
+   ]
+  }
+ },
+ "ARIMA__60D": {
+  "ARIMA__60D": {
+   "order": [
+    1,
+    0,
+    0
+   ]
+  }
+ },
+ "LSTM__120D": {
+  "LSTM__120D": {
+   "lookback": 10,
+   "hidden_size": 64,
+   "num_layers": 1,
+   "dropout": 0.30690957694556953,
+   "learning_rate": 0.0008822945623935996,
+   "batch_size": 32
+  }
+ },
+ "LSTM__1D": {
+  "LSTM__1D": {
+   "lookback": 40,
+   "hidden_size": 128,
+   "num_layers": 3,
+   "dropout": 0.43669579278747933,
+   "learning_rate": 1.1011009389244953e-05,
+   "batch_size": 16
+  }
+ },
+ "LSTM__20D": {
+  "LSTM__20D": {
+   "lookback": 60,
+   "hidden_size": 64,
+   "num_layers": 1,
+   "dropout": 0.43366102092414927,
+   "learning_rate": 0.00040165378978728003,
+   "batch_size": 64
+  }
+ },
+ "LSTM__5D": {
+  "LSTM__5D": {
+   "lookback": 60,
+   "hidden_size": 32,
+   "num_layers": 2,
+   "dropout": 0.07280643770176501,
+   "learning_rate": 0.00033142358094986646,
+   "batch_size": 32
+  }
+ },
+ "LSTM__60D": {
+  "LSTM__60D": {
+   "lookback": 40,
+   "hidden_size": 128,
+   "num_layers": 1,
+   "dropout": 0.2817286632045336,
+   "learning_rate": 0.00030977984852389637,
+   "batch_size": 32
+  }
+ },
+ "Ridge__120D": {
+  "Ridge__120D": {
+   "alpha": 100.0
+  }
+ },
+ "Ridge__1D": {
+  "Ridge__1D": {
+   "alpha": 100.0
+  }
+ },
+ "Ridge__20D": {
+  "Ridge__20D": {
+   "alpha": 100.0
+  }
+ },
+ "Ridge__5D": {
+  "Ridge__5D": {
+   "alpha": 100.0
+  }
+ },
+ "Ridge__60D": {
+  "Ridge__60D": {
+   "alpha": 100.0
+  }
+ },
+ "SVR__120D": {
+  "SVR__120D": {
+   "kernel": "rbf",
+   "C": 0.1,
+   "gamma": 0.1,
+   "epsilon": 0.1
+  }
+ },
+ "SVR__1D": {
+  "SVR__1D": {
+   "kernel": "rbf",
+   "C": 0.1,
+   "gamma": 0.001,
+   "epsilon": 0.001
+  }
+ },
+ "SVR__20D": {
+  "SVR__20D": {
+   "kernel": "rbf",
+   "C": 0.1,
+   "gamma": 0.001,
+   "epsilon": 0.05
+  }
+ },
+ "SVR__5D": {
+  "SVR__5D": {
+   "kernel": "rbf",
+   "C": 0.1,
+   "gamma": 0.001,
+   "epsilon": 0.01
+  }
+ },
+ "SVR__60D": {
+  "SVR__60D": {
+   "kernel": "rbf",
+   "C": 0.1,
+   "gamma": 0.001,
+   "epsilon": 0.05
+  }
+ },
+ "TCN__120D": {
+  "TCN__120D": {
+   "lookback": 10,
+   "channels": 32,
+   "num_levels": 3,
+   "kernel_size": 5,
+   "dropout": 0.30818801756037445,
+   "learning_rate": 0.00016311523818789665,
+   "batch_size": 32
+  }
+ },
+ "TCN__1D": {
+  "TCN__1D": {
+   "lookback": 40,
+   "channels": 32,
+   "num_levels": 2,
+   "kernel_size": 2,
+   "dropout": 0.4903216120970057,
+   "learning_rate": 1.7167212122238608e-05,
+   "batch_size": 16
+  }
+ },
+ "TCN__20D": {
+  "TCN__20D": {
+   "lookback": 40,
+   "channels": 32,
+   "num_levels": 4,
+   "kernel_size": 5,
+   "dropout": 0.16316043961068763,
+   "learning_rate": 0.0004135982655334235,
+   "batch_size": 16
+  }
+ },
+ "TCN__5D": {
+  "TCN__5D": {
+   "lookback": 60,
+   "channels": 32,
+   "num_levels": 4,
+   "kernel_size": 2,
+   "dropout": 0.37090502345916954,
+   "learning_rate": 0.0005330335170645875,
+   "batch_size": 32
+  }
+ },
+ "TCN__60D": {
+  "TCN__60D": {
+   "lookback": 20,
+   "channels": 32,
+   "num_levels": 4,
+   "kernel_size": 5,
+   "dropout": 0.4011924754984665,
+   "learning_rate": 0.0001595349896781062,
+   "batch_size": 16
+  }
+ },
+ "Transformer__120D": {
+  "Transformer__120D": {
+   "d_model": 32,
+   "nhead": 4,
+   "lookback": 60,
+   "num_encoder_layers": 1,
+   "dim_feedforward": 128,
+   "dropout": 0.0632383590011535,
+   "learning_rate": 0.00020332385377475873,
+   "batch_size": 64
+  }
+ },
+ "Transformer__1D": {
+  "Transformer__1D": {
+   "d_model": 64,
+   "nhead": 4,
+   "lookback": 10,
+   "num_encoder_layers": 2,
+   "dim_feedforward": 64,
+   "dropout": 0.2588256238973095,
+   "learning_rate": 3.5074840789944696e-05,
+   "batch_size": 64
+  }
+ },
+ "Transformer__20D": {
+  "Transformer__20D": {
+   "d_model": 32,
+   "nhead": 4,
+   "lookback": 20,
+   "num_encoder_layers": 2,
+   "dim_feedforward": 128,
+   "dropout": 0.17231843381317555,
+   "learning_rate": 0.0003229810364947457,
+   "batch_size": 16
+  }
+ },
+ "Transformer__5D": {
+  "Transformer__5D": {
+   "d_model": 64,
+   "nhead": 4,
+   "lookback": 60,
+   "num_encoder_layers": 2,
+   "dim_feedforward": 64,
+   "dropout": 0.09339782835533393,
+   "learning_rate": 3.228471010700126e-05,
+   "batch_size": 32
+  }
+ },
+ "Transformer__60D": {
+  "Transformer__60D": {
+   "d_model": 64,
+   "nhead": 2,
+   "lookback": 20,
+   "num_encoder_layers": 2,
+   "dim_feedforward": 128,
+   "dropout": 0.18021046428710397,
+   "learning_rate": 0.0002508168603894425,
+   "batch_size": 16
+  }
+ },
+ "TSMixer__120D": {
+  "TSMixer__120D": {
+   "lookback": 60,
+   "num_mixing_blocks": 3,
+   "feedforward_dim": 128,
+   "dropout": 0.37871158551513967,
+   "learning_rate": 0.0007673914043886094,
+   "batch_size": 32
+  }
+ },
+ "TSMixer__1D": {
+  "TSMixer__1D": {
+   "lookback": 20,
+   "num_mixing_blocks": 3,
+   "feedforward_dim": 32,
+   "dropout": 0.12005904402812675,
+   "learning_rate": 0.0004285511037713443,
+   "batch_size": 64
+  }
+ },
+ "TSMixer__20D": {
+  "TSMixer__20D": {
+   "lookback": 20,
+   "num_mixing_blocks": 3,
+   "feedforward_dim": 128,
+   "dropout": 0.42402426465515114,
+   "learning_rate": 0.00010559311975347645,
+   "batch_size": 16
+  }
+ },
+ "TSMixer__5D": {
+  "TSMixer__5D": {
+   "lookback": 10,
+   "num_mixing_blocks": 3,
+   "feedforward_dim": 128,
+   "dropout": 0.1506570105797909,
+   "learning_rate": 5.376695118445604e-05,
+   "batch_size": 32
+  }
+ },
+ "TSMixer__60D": {
+  "TSMixer__60D": {
+   "lookback": 20,
+   "num_mixing_blocks": 3,
+   "feedforward_dim": 64,
+   "dropout": 0.48589104136048034,
+   "learning_rate": 0.0008411909465645721,
+   "batch_size": 32
+  }
+ },
+ "XGBoost__120D": {
+  "XGBoost__120D": {
+   "n_estimators": 200,
+   "learning_rate": 0.017082879473620815,
+   "max_depth": 7,
+   "min_child_weight": 8,
+   "subsample": 0.9652993093707195,
+   "colsample_bytree": 0.937128427514354,
+   "gamma": 3.895614473765833,
+   "reg_alpha": 0.041000478011340276,
+   "reg_lambda": 4.048439155895913
+  }
+ },
+ "XGBoost__1D": {
+  "XGBoost__1D": {
+   "n_estimators": 800,
+   "learning_rate": 0.036566240152924714,
+   "max_depth": 5,
+   "min_child_weight": 7,
+   "subsample": 0.7747977634941555,
+   "colsample_bytree": 0.6125057341822129,
+   "gamma": 0.005443460251220992,
+   "reg_alpha": 0.005082962821793838,
+   "reg_lambda": 1.404881719854245
+  }
+ },
+ "XGBoost__20D": {
+  "XGBoost__20D": {
+   "n_estimators": 100,
+   "learning_rate": 0.011694726186819776,
+   "max_depth": 8,
+   "min_child_weight": 7,
+   "subsample": 0.6147415422825057,
+   "colsample_bytree": 0.6978320174181488,
+   "gamma": 0.0026378374959673593,
+   "reg_alpha": 0.0,
+   "reg_lambda": 85.10753924578457
+  }
+ },
+ "XGBoost__5D": {
+  "XGBoost__5D": {
+   "n_estimators": 600,
+   "learning_rate": 0.02549081275006063,
+   "max_depth": 9,
+   "min_child_weight": 1,
+   "subsample": 0.8821442761183806,
+   "colsample_bytree": 0.6026856068498182,
+   "gamma": 0.06277881023184816,
+   "reg_alpha": 0.0,
+   "reg_lambda": 6.555186656691924
+  }
+ },
+ "XGBoost__60D": {
+  "XGBoost__60D": {
+   "n_estimators": 100,
+   "learning_rate": 0.015790197381735135,
+   "max_depth": 3,
+   "min_child_weight": 2,
+   "subsample": 0.8351326290848982,
+   "colsample_bytree": 0.9760349097431569,
+   "gamma": 0.4831189336665836,
+   "reg_alpha": 2.371030610027874,
+   "reg_lambda": 0.0026278367904708578
+  }
+ }
+}

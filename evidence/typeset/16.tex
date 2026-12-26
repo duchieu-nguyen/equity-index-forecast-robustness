@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{SVR tests under paired changes in numerical tolerance.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+Procedure & HAC & MBB & GW 5 & GW 120 & Int. & Block 5 & Roll 5 \\
+\colrule
+Baseline & $<0.0001$ & $0.0064$ & $<0.0001$ & $0.0356$ & $0.3678$ & $0.0503$ & $0.0208$ \\
+Fixed & $<0.0001$ & $0.0064$ & $<0.0001$ & $0.0361$ & $0.3678$ & $0.0545$ & $0.0224$ \\
+Reselected & $0.3172$ & $1.0000$ & $1.0000$ & $0.0361$ & $0.9015$ & $1.0000$ & $1.0000$ \\
+\botrule
+\end{tabular*}}
+\label{tab:v16}
+\begin{tabnote}
+Holm-adjusted probabilities. HAC and MBB test H1. GW tests conditional parity, and Int.\ tests the joint interaction. Block and Roll test calendar equality and local parity. Numbers in headers indicate horizons. We use $L=20$, the baseline states and, for resampling, $b=60$ and $B=4999$.
+\end{tabnote}
+\end{table}

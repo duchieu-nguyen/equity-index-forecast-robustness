@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying research manuscript when referring to this replication package."
+title: "How robust are equity index return forecasts? Evidence from the S&P 500 and Russell 2000"
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Doan Duc Hieu
+  - family-names: Duong
+    given-names: Phi Long
+keywords:
+  - equity returns
+  - forecast evaluation
+  - model selection
+  - financial econometrics
+

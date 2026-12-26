@@ -1,0 +1,123 @@
+# Statistical Evaluation Pipeline V3 - Isolated Smoke Integration Config
+# Consumes results/training_v3_smoke/ and writes ONLY to results/evaluation_v3_smoke/.
+mode: smoke_v3
+schema_version: "1.0"
+input_format: v3_parquet
+
+paths:
+  input_dir: results/training_v3_smoke
+  predictions_dir: results/training_v3_smoke/predictions
+  manifests_dir: results/training_v3_smoke/manifests
+  training_audit_dir: results/training_v3_smoke/audit
+  output_dir: results/evaluation_v3_smoke
+
+research_design:
+  models:
+    - ARIMA
+    - Ridge
+    - SVR
+    - XGBoost
+    - LSTM
+    - Transformer
+    - TCN
+    - TSMixer
+  conventional_models:
+    - ARIMA
+    - Ridge
+    - SVR
+    - XGBoost
+  neural_models:
+    - LSTM
+    - Transformer
+    - TCN
+    - TSMixer
+  horizons:
+    - 1D
+    - 20D
+  horizon_days:
+    1D: 1
+    20D: 20
+  reference_seed: 42
+  neural_seeds: [42, 101]
+  primary_benchmark: Fixed_Purged_HM
+  expected_holdout_origins: 40
+  expected_validation_origins: 40
+  expected_candidate_holdout_rows: 960
+  alpha: 0.05
+
+inference:
+  pvalue_convention: finite_mc
+  hac_bandwidth_baseline: 5
+  hac_bandwidths_sensitivity: [5, 10]
+  h1_bootstrap:
+    n_boot: 199
+    baseline_block_length: 10
+    block_lengths: [10, 20]
+    seed: 20260401
+    batch_size: 128
+    resample_denominator_sensitivity: true
+  h2_regimes:
+    baseline_col: regime_20_33_67
+    all_regime_cols:
+      - regime_20_33_67
+      - regime_10_33_67
+      - regime_60_33_67
+      - regime_20_25_75
+      - regime_20_20_80
+    include_horizon_lag_sensitivity: true
+  h3_blocks:
+    validation_blocks: ["2015-2016", "2017-2018", "2019-2020"]
+    holdout_blocks: ["2021-2022", "2023-2024", "2025-2026"]
+    excluded_holdout_blocks: ["2020-11-12"]
+  h3_fluctuation:
+    window_size: 20
+    baseline_n_boot: 199
+    legacy_n_boot: 199
+    n_boot_sensitivity: [199]
+    baseline_block_length: 10
+    block_lengths: [10]
+    seed: 20260402
+    batch_size: 128
+  dm_test:
+    bartlett_fallback_sensitivity: true
+  excess_da:
+    extra_bandwidth_sensitivity: [5]
+
+multiseed:
+  enabled: true
+  full_sensitivity_all_seeds: false
+  include_seed_ensemble_strategy: true
+
+ablation:
+  models: [Ridge, XGBoost, LSTM]
+  reference_seed: 42
+  full_feature_set: Full_Model
+
+benchmarks:
+  all_benchmarks:
+    - Fixed_Purged_HM
+    - Zero_Return
+    - Expanding_HM
+    - Expanding_HM_NonOverlapping
+    - Rolling_HM_60
+    - Rolling_HM_120
+    - Rolling_HM_252
+    - Direct_AR1
+    - Iterated_Daily_AR1
+    - AR2
+    - ARp_BIC
+    - OLS_Return_lag_1
+    - OLS_VIXCLS
+    - Regime_Conditional_Mean
+
+non_overlapping:
+  enabled: true
+  small_sample_threshold: 10
+
+reporting:
+  generate_tables: true
+  generate_figures: true
+  figure_dpi: 150
+  figure_formats: [pdf, png]
+  strict_validation: false
+

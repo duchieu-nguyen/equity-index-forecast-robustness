@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{H1 bootstrap horizon equality across seed panels.}
+{\small%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Model & Raw $p_{42}$ & Holm $p_{42}$ & Reject / valid \\
+\colrule
+ARIMA & $0.0990$ & $0.6930$ & 0/10 \\
+Ridge & $0.4946$ & $1.0000$ & 0/10 \\
+SVR & $0.0008$ & $0.0064$ & 10/10 \\
+XGBoost & $0.6024$ & $1.0000$ & 0/10 \\
+LSTM & $0.5386$ & $1.0000$ & 0/10 \\
+Transformer & $0.3142$ & $1.0000$ & 1/10 \\
+TCN & $0.7596$ & $1.0000$ & 0/10 \\
+TSMixer & $0.8204$ & $1.0000$ & 0/10 \\
+\botrule
+\end{tabular*}}
+\label{tab:vS2}
+\begin{tabnote}
+Baseline specification. Entries with a slash count adjusted rejections / valid panels. The panels reuse the same returns and include seed 42 once.
+\end{tabnote}
+\end{table}

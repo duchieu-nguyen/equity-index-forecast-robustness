@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Sensitivity of Holm rejection counts to the inference specification.}
+{\small%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+Test & I & II & III & IV & V & Total \\
+\colrule
+H1 Wald & 2 & 2 & 2 & 2 & -- & 8/32 \\
+H1 MBB & 1 & 1 & 1 & 1 & 1 & 5/40 \\
+H2 parity & 59 & 17 & 16 & 19 & 17 & 128/1000 \\
+H2 interaction & 12 & 2 & 7 & 19 & -- & 40/160 \\
+H3 validation & 13 & 1 & 0 & 1 & -- & 15/160 \\
+H3 holdout & 17 & 7 & 2 & 4 & -- & 30/160 \\
+Rolling, 60 & 2 & 3 & 2 & -- & -- & 7/120 \\
+Rolling, 120 & 1 & 1 & 1 & -- & -- & 3/120 \\
+\botrule
+\end{tabular*}}
+\label{tab:v12}
+\begin{tabnote}
+Columns I--V follow $L=5,20,60,119,h-1$ where applicable. H1 MBB uses $b=20,40,60,80,120$. Rolling rows use $B=500,1999,4999$ at the stated block length. H2 pools all five state definitions. Totals count repeated tests on shared data.
+\end{tabnote}
+\end{table}

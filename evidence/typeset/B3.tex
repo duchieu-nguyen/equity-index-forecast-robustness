@@ -1,0 +1,35 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Individual fits and the equal-weight forecast ensemble.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+Model & $h$ & Median & Min. & Max. & IQR & Wins & Ensemble \\
+\colrule
+LSTM & 1D & $0.37$ & $-1.31$ & $0.74$ & $1.39$ & 7 & $0.53$ \\
+LSTM & 5D & $-1.34$ & $-3.57$ & $1.19$ & $2.39$ & 2 & $0.66$ \\
+LSTM & 20D & $0.18$ & $-2.96$ & $1.47$ & $1.20$ & 6 & $0.61$ \\
+LSTM & 60D & $-0.17$ & $-6.10$ & $2.93$ & $2.90$ & 5 & $3.67$ \\
+LSTM & 120D & $-0.87$ & $-6.13$ & $3.15$ & $3.63$ & 2 & $-0.36$ \\
+Transformer & 1D & $-10.35$ & $-58.86$ & $-2.81$ & $8.31$ & 0 & $-0.73$ \\
+Transformer & 5D & $-6.97$ & $-24.83$ & $-1.99$ & $6.72$ & 0 & $-4.02$ \\
+Transformer & 20D & $-17.17$ & $-53.05$ & $-9.12$ & $7.32$ & 0 & $-10.83$ \\
+Transformer & 60D & $-35.38$ & $-61.70$ & $-16.95$ & $26.61$ & 0 & $-27.90$ \\
+Transformer & 120D & $-13.77$ & $-29.81$ & $0.53$ & $14.13$ & 1 & $-1.68$ \\
+TCN & 1D & $0.16$ & $-5.78$ & $0.84$ & $0.75$ & 6 & $0.65$ \\
+TCN & 5D & $1.12$ & $0.29$ & $1.59$ & $0.46$ & 10 & $1.63$ \\
+TCN & 20D & $1.46$ & $-3.45$ & $3.04$ & $1.22$ & 9 & $2.06$ \\
+TCN & 60D & $3.12$ & $-2.48$ & $4.60$ & $1.87$ & 8 & $4.67$ \\
+TCN & 120D & $-0.35$ & $-9.09$ & $2.69$ & $5.71$ & 4 & $1.24$ \\
+TSMixer & 1D & $-0.67$ & $-2.14$ & $0.25$ & $0.98$ & 3 & $0.10$ \\
+TSMixer & 5D & $-0.10$ & $-1.38$ & $0.24$ & $0.57$ & 4 & $0.22$ \\
+TSMixer & 20D & $-2.68$ & $-14.53$ & $4.22$ & $5.84$ & 3 & $0.34$ \\
+TSMixer & 60D & $-27.09$ & $-165.43$ & $7.59$ & $23.38$ & 1 & $-6.25$ \\
+TSMixer & 120D & $-4.97$ & $-9.26$ & $-0.76$ & $2.43$ & 0 & $-3.66$ \\
+\botrule
+\end{tabular*}}
+\label{tab:vB3}
+\begin{tabnote}
+OOS $R^2$ in percent, IQR in points. Wins count individual fits beating fixed HM out of ten. The last column scores the average forecast. Table~\ref{tab:v4} reports mean individual scores.
+\end{tabnote}
+\end{table}

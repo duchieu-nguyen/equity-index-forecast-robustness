@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\setlength{\tabcolsep}{2.5pt}
+\tbl{Expanded penalties and target standardisation. Holdout OOS $R^2$ in percent.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+H & $\alpha$ & Ridge & $C_0$ & $C_1$ & SVR$_0$ & SVR$_1$ & Splits & XGBoost \\
+\colrule
+1D & $10^{5}$ & $0.18$ & $10^{-3}$ & $10^{-2}$ & $0.64$ & $1.12$ & 278 & $0.76$ \\
+5D & $10^{4}$ & $1.09$ & $10^{-4}$ & $10^{-4}$ & $0.46$ & $0.46$ & 869 & $-0.58$ \\
+20D & $10^{6}$ & $0.04$ & $10^{-4}$ & $10^{-4}$ & $1.17$ & $1.15$ & 3286 & $2.22$ \\
+60D & $10^{6}$ & $0.04$ & $10^{-4}$ & $10^{-4}$ & $3.50$ & $3.53$ & 11\,884 & $2.63$ \\
+120D & $10^{6}$ & $-0.01$ & $10^{-2}$ & $10^{-2}$ & $-9.82$ & $-9.89$ & 300 & $-3.21$ \\
+\botrule
+\end{tabular*}}
+\label{tab:bounds}
+\begin{tabnote}
+Penalties are selected in the fifth validation fold. Subscripts 0 and 1 denote solver tolerances of $10^{-3}$ and $10^{-5}$ on the 112-point SVR grid. Splits are summed across all trees trained on standardised targets. Each comparison replaces one model and keeps the reference HM fixed.
+\end{tabnote}
+\end{table}

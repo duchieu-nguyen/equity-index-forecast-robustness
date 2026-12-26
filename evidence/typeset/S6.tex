@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{H3 rolling parity across seed panels.}
+{\small%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Model & 1D & 5D & 20D & 60D & 120D \\
+\colrule
+ARIMA & 0/10 & 0/10 & 0/10 & 0/10 & 0/10 \\
+Ridge & 0/10 & 0/10 & 0/10 & 0/10 & 0/10 \\
+SVR & 0/10 & 10/10 & 0/10 & 0/10 & 0/10 \\
+XGBoost & 0/10 & 0/10 & 0/10 & 0/10 & 0/10 \\
+LSTM & 0/10 & 0/10 & 0/10 & 0/10 & 0/10 \\
+Transformer & 3/10 & 2/10 & 0/10 & 1/10 & 0/10 \\
+TCN & 0/10 & 0/10 & 0/10 & 0/10 & 0/10 \\
+TSMixer & 0/10 & 0/10 & 0/10 & 1/10 & 0/10 \\
+\botrule
+\end{tabular*}}
+\label{tab:vS6}
+\begin{tabnote}
+Baseline specification. Entries with a slash count adjusted rejections / valid panels. The panels reuse the same returns and include seed 42 once.
+\end{tabnote}
+\end{table}

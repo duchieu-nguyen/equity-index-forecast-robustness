@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Single and joint feature omissions in percentage points.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+Model & H & Sum$_R$ & Pair$_R$ & $J_R$ & Sum$_V$ & Pair$_V$ & $J_V$ \\
+\colrule
+Ridge & 1D & $0.14$ & $0.22$ & $0.07$ & $-0.88$ & $-0.86$ & $0.02$ \\
+Ridge & 5D & $0.25$ & $0.18$ & $-0.07$ & $-0.80$ & $-0.59$ & $0.21$ \\
+Ridge & 20D & $-0.11$ & $-0.11$ & $-0.01$ & $-1.68$ & $-0.95$ & $0.73$ \\
+Ridge & 60D & $-1.29$ & $-1.17$ & $0.12$ & $2.74$ & $0.95$ & $-1.80$ \\
+Ridge & 120D & $-0.72$ & $-0.56$ & $0.16$ & $10.70$ & $5.30$ & $-5.40$ \\
+XGBoost & 1D & $0.38$ & $0.19$ & $-0.19$ & $0.37$ & $0.37$ & $0.00$ \\
+XGBoost & 5D & $-0.10$ & $0.07$ & $0.16$ & $-0.50$ & $-0.22$ & $0.28$ \\
+XGBoost & 20D & $-0.70$ & $-0.53$ & $0.17$ & $0.06$ & $0.10$ & $0.04$ \\
+XGBoost & 60D & $0.00$ & $0.00$ & $0.00$ & $0.00$ & $0.00$ & $0.00$ \\
+XGBoost & 120D & $0.00$ & $0.00$ & $0.00$ & $0.00$ & $0.00$ & $0.00$ \\
+LSTM & 1D & $-0.21$ & $-0.08$ & $0.13$ & $0.52$ & $0.12$ & $-0.40$ \\
+LSTM & 5D & $1.55$ & $-2.75$ & $-4.31$ & $3.89$ & $2.03$ & $-1.86$ \\
+LSTM & 20D & $-3.96$ & $-1.43$ & $2.53$ & $-1.25$ & $-0.91$ & $0.33$ \\
+LSTM & 60D & $-0.64$ & $0.98$ & $1.62$ & $-8.32$ & $4.19$ & $12.50$ \\
+LSTM & 120D & $-10.06$ & $-1.46$ & $8.59$ & $-4.77$ & $-1.96$ & $2.81$ \\
+\botrule
+\end{tabular*}}
+\label{tab:vS10}
+\begin{tabnote}
+$R$ pairs lagged returns with momentum. $V$ pairs historical volatility with VIX. Sum adds the two single-omission changes. Pair removes both inputs in one fit. $J$ is Pair minus Sum before rounding. Positive Pair values favour the reduced forecast. LSTM uses seed 42.
+\end{tabnote}
+\end{table}

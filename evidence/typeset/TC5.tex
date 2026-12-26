@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Full-feature XGBoost holdout diagnostics.}
+{\small%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+$h$ & Trees & Active & Splits & Leaves & Mean & SD \\
+\colrule
+1D & 500 & 77 & 244 & 744 & $0.000277$ & $0.000497$ \\
+5D & 800 & 84 & 265 & 1065 & $0.001384$ & $0.003305$ \\
+20D & 900 & 9 & 16 & 916 & $0.005743$ & $0.002500$ \\
+60D & 100 & 0 & 0 & 100 & $0.018063$ & $0.000000$ \\
+120D & 200 & 0 & 0 & 200 & $0.035562$ & $0.000000$ \\
+\botrule
+\end{tabular*}}
+\label{tab:vTC5}
+\begin{tabnote}
+Active counts trees with at least one split. Forecast means and standard deviations are in decimal log-return units.
+\end{tabnote}
+\end{table}

@@ -1,0 +1,6 @@
+design,candidates,outer_validation,holdout,other_refits,total
+SP500_reference,3000,100,200,40,3340
+annual,0,0,0,174,174
+patience,0,0,0,100,100
+SP500_rescoring,1800,0,200,0,2000
+Russell2000,3000,100,200,0,3300

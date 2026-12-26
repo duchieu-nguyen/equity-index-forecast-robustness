@@ -1,0 +1,235 @@
+# Reference design for equity index return forecasts
+
+schema_version: "1.0"
+pipeline_version: "3.0.0"
+run_id: "production_v3"
+mode: "production"
+from_scratch: true
+allow_resume_completed_jobs: true
+allow_warm_start_from_old_checkpoints: false
+
+paths:
+  raw_sp500: "dataset/1.0.0_sp500.csv"
+  raw_vix: "dataset/1.0.0_vixcls.csv"
+  processed_dataset: "dataset/3.0.3_val_folds.csv"
+  daily_returns: "dataset/2.0.0_return.csv"
+  output_root: "results/training_v3"
+
+data:
+  common_start_date: "1990-01-02"
+  common_end_date: "2026-09-28"
+  expected_aligned_dates: 9252
+  expected_retained_rows: 9073
+  expected_train_rows: 6351
+  expected_val_rows: 1360
+  expected_holdout_rows: 1362
+  expected_train_start: "1990-03-27"
+  expected_train_end: "2015-06-09"
+  expected_val_start: "2015-06-10"
+  expected_val_end: "2020-10-30"
+  expected_holdout_start: "2020-11-02"
+  expected_holdout_end: "2026-04-07"
+  expected_val_folds: 5
+  expected_fold_rows: 272
+  horizons: ["1D", "5D", "20D", "60D", "120D"]
+  horizon_steps:
+    1D: 1
+    5D: 5
+    20D: 20
+    60D: 60
+    120D: 120
+  features:
+    - Return_lag_1
+    - Return_lag_5
+    - Return_lag_20
+    - Momentum_5D
+    - Momentum_20D
+    - Momentum_60D
+    - Volatility_5D
+    - Volatility_20D
+    - Volatility_60D
+    - VIXCLS
+    - VIX_lag_1
+    - VIX_change_1D
+    - VIX_pct_change_1D
+    - HL_range
+    - OC_return
+    - Volume_change
+  feature_groups:
+    Lagged_Returns: ["Return_lag_1", "Return_lag_5", "Return_lag_20"]
+    Momentum: ["Momentum_5D", "Momentum_20D", "Momentum_60D"]
+    Historical_Volatility: ["Volatility_5D", "Volatility_20D", "Volatility_60D"]
+    VIX: ["VIXCLS", "VIX_lag_1", "VIX_change_1D", "VIX_pct_change_1D"]
+    Intraday: ["HL_range", "OC_return"]
+    Trading_Volume: ["Volume_change"]
+  joint_ablation_groups:
+    Historical_Volatility_VIX: ["Historical_Volatility", "VIX"]
+    Lagged_Returns_Momentum: ["Lagged_Returns", "Momentum"]
+
+regimes:
+  min_history: 252
+  configurations:
+    regime_20_33_67: {window: 20, lower_pct: 33, upper_pct: 67}
+    regime_10_33_67: {window: 10, lower_pct: 33, upper_pct: 67}
+    regime_60_33_67: {window: 60, lower_pct: 33, upper_pct: 67}
+    regime_20_25_75: {window: 20, lower_pct: 25, upper_pct: 75}
+    regime_20_20_80: {window: 20, lower_pct: 20, upper_pct: 80}
+  expected_baseline_holdout_counts:
+    Low: 332
+    Normal: 599
+    High: 431
+
+calendar_blocks:
+  validation:
+    "2015-2016": ["2015-01-01", "2016-12-31"]
+    "2017-2018": ["2017-01-01", "2018-12-31"]
+    "2019-2020": ["2019-01-01", "2020-12-31"]
+  holdout:
+    "2020-11-12": ["2020-11-01", "2020-12-31"]
+    "2021-2022": ["2021-01-01", "2022-12-31"]
+    "2023-2024": ["2023-01-01", "2024-12-31"]
+    "2025-2026": ["2025-01-01", "2026-04-07"]
+  holdout_h3_excluded_blocks: ["2020-11-12"]
+
+protocol:
+  execution_convention: "after_close"
+  apply_purging: true
+  internal_val_ratio: 0.15
+  inner_cv_splits: 3
+  final_selection_rule: "fold_5"
+  reference_seed: 42
+  optuna_sampler_seed: 42
+  tuning_candidate_seed: 42
+  multiseed_seeds: [42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+  deterministic_torch: true
+  device: "auto"
+  prevent_silent_oom_batch_change: true
+
+models:
+  conventional: ["ARIMA", "Ridge", "SVR", "XGBoost"]
+  neural: ["LSTM", "Transformer", "TCN", "TSMixer"]
+
+  ARIMA:
+    candidate_orders:
+      - [1, 0, 0]
+      - [0, 0, 1]
+      - [1, 0, 1]
+    selection_criterion: "AIC"
+    multi_step_method: "exact_state_space_filter"
+    deterministic_seed: null
+
+  Ridge:
+    alpha: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0]
+    random_state: 42
+
+  SVR:
+    kernel: "rbf"
+    C: [0.1, 1.0, 10.0, 100.0]
+    gamma: ["scale", 0.001, 0.01, 0.1]
+    epsilon: [0.001, 0.01, 0.05, 0.1]
+    cache_size_mb: 320
+    deterministic_seed: null
+
+  XGBoost:
+    n_trials: 50
+    random_state: 42
+    tree_method: "hist"
+    n_jobs: -1
+    constant_prediction_atol: 1.0e-12
+    search_space:
+      n_estimators: {min: 100, max: 1000, step: 100}
+      learning_rate: {min: 0.01, max: 0.2, log: true}
+      max_depth: {min: 2, max: 10}
+      min_child_weight: {min: 1, max: 10}
+      subsample: {min: 0.6, max: 1.0}
+      colsample_bytree: {min: 0.6, max: 1.0}
+      gamma_zero_prob: 0.2
+      gamma_pos: {min: 1.0e-8, max: 5.0, log: true}
+      reg_alpha_zero_prob: 0.2
+      reg_alpha_pos: {min: 1.0e-8, max: 10.0, log: true}
+      reg_lambda: {min: 1.0e-3, max: 100.0, log: true}
+
+  neural_common:
+    n_trials: 30
+    max_epochs: 1000
+    patience: 7
+    grad_clip_norm: 1.0
+    loss: "mse"
+    use_pruning: false
+    num_workers: 0
+
+  LSTM:
+    optimizer: "Adam"
+    weight_decay: 0.0
+    search_space:
+      lookback: [10, 20, 40, 60]
+      hidden_size: [32, 64, 128]
+      num_layers: [1, 2, 3]
+      dropout: {min: 0.0, max: 0.5}
+      learning_rate: {min: 1.0e-5, max: 1.0e-3, log: true}
+      batch_size: [16, 32, 64]
+
+  Transformer:
+    optimizer: "AdamW"
+    # Verified from old Optuna tuning (transformer_model.py line 84):
+    # torch.optim.AdamW(m.parameters(), lr=t_lr) uses PyTorch default weight_decay=0.01.
+    # Applied identically across tuning, validation, holdout, multi-seed, and ablation.
+    weight_decay: 0.01
+    search_space:
+      lookback: [10, 20, 40, 60]
+      d_model: [32, 64]
+      nhead: [2, 4]
+      num_encoder_layers: [1, 2]
+      dim_feedforward: [64, 128]
+      dropout: {min: 0.05, max: 0.3}
+      learning_rate: {min: 1.0e-5, max: 5.0e-4, log: true}
+      batch_size: [16, 32, 64]
+
+  TCN:
+    optimizer: "AdamW"
+    weight_decay: 1.0e-4
+    enqueue_prior_config:
+      lookback: 20
+      channels: 64
+      num_levels: 3
+      kernel_size: 3
+      dropout: 0.1
+      learning_rate: 1.0e-4
+      batch_size: 32
+    search_space:
+      lookback: [10, 20, 40, 60]
+      channels: [32, 64, 128]
+      num_levels: [2, 3, 4]
+      kernel_size: [2, 3, 5]
+      dropout: {min: 0.0, max: 0.5}
+      learning_rate: {min: 1.0e-5, max: 1.0e-3, log: true}
+      batch_size: [16, 32, 64]
+
+  TSMixer:
+    optimizer: "AdamW"
+    weight_decay: 1.0e-4
+    enqueue_prior_config:
+      lookback: 20
+      num_mixing_blocks: 3
+      feedforward_dim: 64
+      dropout: 0.1
+      learning_rate: 1.0e-4
+      batch_size: 32
+    search_space:
+      lookback: [10, 20, 40, 60]
+      num_mixing_blocks: [1, 2, 3, 4]
+      feedforward_dim: [32, 64, 128]
+      dropout: {min: 0.0, max: 0.5}
+      learning_rate: {min: 1.0e-5, max: 1.0e-3, log: true}
+      batch_size: [16, 32, 64]
+
+ablation:
+  models: ["Ridge", "XGBoost", "LSTM"]
+  lstm_seeds: [42]
+  include_joint_groups: true
+
+benchmarks:
+  rolling_windows: [60, 120, 252]
+  max_ar_order: 5
+  ols_features: ["Return_lag_1", "VIXCLS"]
+

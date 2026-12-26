@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Effective sample sizes for full-feature neural holdout fits.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+$h$ & Eligible & Val. & Purge & LSTM & Transformer & TCN & TSMixer \\
+\colrule
+1D & 7711 & 1157 & 0 & 6515 & 6545 & 6495 & 6545 \\
+5D & 7707 & 1157 & 4 & 6487 & 6527 & 6527 & 6537 \\
+20D & 7692 & 1154 & 19 & 6500 & 6510 & 6500 & 6500 \\
+60D & 7652 & 1148 & 59 & 6386 & 6436 & 6426 & 6426 \\
+120D & 7592 & 1139 & 119 & 6275 & 6295 & 6275 & 6315 \\
+\botrule
+\end{tabular*}}
+\label{tab:vTC6}
+\begin{tabnote}
+Eligible follows the outer purge. Val. is the internal checkpoint sample. Purge counts additional labels excluded at that boundary. The last four columns count training sequences. Each fit retains 1362 evaluation origins.
+\end{tabnote}
+\end{table}

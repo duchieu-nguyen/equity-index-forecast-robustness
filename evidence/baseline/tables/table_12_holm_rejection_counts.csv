@@ -1,0 +1,65 @@
+test_family,specification,n_tests,n_holm_reject
+H1_HAC,bandwidth=5,8,2
+H1_HAC,bandwidth=20,8,2
+H1_HAC,bandwidth=60,8,2
+H1_HAC,bandwidth=119,8,2
+H1_BOOT,"block_length=20, bandwidth=20",8,1
+H1_BOOT,"block_length=40, bandwidth=20",8,1
+H1_BOOT,"block_length=60, bandwidth=20",8,1
+H1_BOOT,"block_length=80, bandwidth=20",8,1
+H1_BOOT,"block_length=120, bandwidth=20",8,1
+H2_GW,"regime_col=regime_10_33_67, bandwidth_spec=L119",40,4
+H2_GW,"regime_col=regime_10_33_67, bandwidth_spec=L20",40,3
+H2_GW,"regime_col=regime_10_33_67, bandwidth_spec=L5",40,11
+H2_GW,"regime_col=regime_10_33_67, bandwidth_spec=L60",40,3
+H2_GW,"regime_col=regime_10_33_67, bandwidth_spec=L_h_minus_1",40,4
+H2_GW,"regime_col=regime_20_20_80, bandwidth_spec=L119",40,4
+H2_GW,"regime_col=regime_20_20_80, bandwidth_spec=L20",40,3
+H2_GW,"regime_col=regime_20_20_80, bandwidth_spec=L5",40,10
+H2_GW,"regime_col=regime_20_20_80, bandwidth_spec=L60",40,3
+H2_GW,"regime_col=regime_20_20_80, bandwidth_spec=L_h_minus_1",40,3
+H2_GW,"regime_col=regime_20_25_75, bandwidth_spec=L119",40,4
+H2_GW,"regime_col=regime_20_25_75, bandwidth_spec=L20",40,3
+H2_GW,"regime_col=regime_20_25_75, bandwidth_spec=L5",40,10
+H2_GW,"regime_col=regime_20_25_75, bandwidth_spec=L60",40,3
+H2_GW,"regime_col=regime_20_25_75, bandwidth_spec=L_h_minus_1",40,4
+H2_GW,"regime_col=regime_20_33_67, bandwidth_spec=L119",40,3
+H2_GW,"regime_col=regime_20_33_67, bandwidth_spec=L20",40,4
+H2_GW,"regime_col=regime_20_33_67, bandwidth_spec=L5",40,12
+H2_GW,"regime_col=regime_20_33_67, bandwidth_spec=L60",40,3
+H2_GW,"regime_col=regime_20_33_67, bandwidth_spec=L_h_minus_1",40,3
+H2_GW,"regime_col=regime_60_33_67, bandwidth_spec=L119",40,4
+H2_GW,"regime_col=regime_60_33_67, bandwidth_spec=L20",40,4
+H2_GW,"regime_col=regime_60_33_67, bandwidth_spec=L5",40,16
+H2_GW,"regime_col=regime_60_33_67, bandwidth_spec=L60",40,4
+H2_GW,"regime_col=regime_60_33_67, bandwidth_spec=L_h_minus_1",40,3
+H2_INTER,"regime_col=regime_10_33_67, bandwidth=5",8,2
+H2_INTER,"regime_col=regime_10_33_67, bandwidth=20",8,0
+H2_INTER,"regime_col=regime_10_33_67, bandwidth=60",8,0
+H2_INTER,"regime_col=regime_10_33_67, bandwidth=119",8,4
+H2_INTER,"regime_col=regime_20_20_80, bandwidth=5",8,1
+H2_INTER,"regime_col=regime_20_20_80, bandwidth=20",8,1
+H2_INTER,"regime_col=regime_20_20_80, bandwidth=60",8,1
+H2_INTER,"regime_col=regime_20_20_80, bandwidth=119",8,6
+H2_INTER,"regime_col=regime_20_25_75, bandwidth=5",8,3
+H2_INTER,"regime_col=regime_20_25_75, bandwidth=20",8,1
+H2_INTER,"regime_col=regime_20_25_75, bandwidth=60",8,3
+H2_INTER,"regime_col=regime_20_25_75, bandwidth=119",8,5
+H2_INTER,"regime_col=regime_20_33_67, bandwidth=5",8,4
+H2_INTER,"regime_col=regime_20_33_67, bandwidth=20",8,0
+H2_INTER,"regime_col=regime_20_33_67, bandwidth=60",8,1
+H2_INTER,"regime_col=regime_20_33_67, bandwidth=119",8,1
+H2_INTER,"regime_col=regime_60_33_67, bandwidth=5",8,2
+H2_INTER,"regime_col=regime_60_33_67, bandwidth=20",8,0
+H2_INTER,"regime_col=regime_60_33_67, bandwidth=60",8,2
+H2_INTER,"regime_col=regime_60_33_67, bandwidth=119",8,3
+H3_BLOCK_HOLDOUT,bandwidth=5,40,17
+H3_BLOCK_HOLDOUT,bandwidth=20,40,7
+H3_BLOCK_HOLDOUT,bandwidth=60,40,2
+H3_BLOCK_HOLDOUT,bandwidth=119,40,4
+H3_FLUCT,"n_boot=500, block_length=60",40,2
+H3_FLUCT,"n_boot=500, block_length=120",40,1
+H3_FLUCT,"n_boot=1999, block_length=60",40,3
+H3_FLUCT,"n_boot=1999, block_length=120",40,1
+H3_FLUCT,"n_boot=4999, block_length=60",40,2
+H3_FLUCT,"n_boot=4999, block_length=120",40,1

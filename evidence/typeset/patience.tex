@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\setlength{\tabcolsep}{2.5pt}
+\tbl{LSTM holdout sensitivity to patience across ten seeds per horizon.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccccccc@{}}
+\toprule
+H & $R^2_7$ & $R^2_{15}$ & $R^2_{30}$ & $P_7$ & $P_{15}$ & $P_{30}$ & $E_7$ & $E_{15}$ & $E_{30}$ \\
+\colrule
+1D & $-0.04$ & $0.25$ & $0.30$ & 7 & 8 & 8 & 1 & 1 & 1 \\
+5D & $-1.46$ & $-1.44$ & $-1.20$ & 2 & 2 & 3 & 3 & 3 & 2 \\
+20D & $0.06$ & $-0.02$ & $-0.02$ & 6 & 4 & 4 & 6 & 6 & 6 \\
+60D & $-0.46$ & $-0.47$ & $-0.47$ & 5 & 5 & 5 & 0 & 0 & 0 \\
+120D & $-1.73$ & $-1.72$ & $-1.72$ & 2 & 2 & 2 & 6 & 6 & 6 \\
+\botrule
+\end{tabular*}}
+\label{tab:patience}
+\begin{tabnote}
+Subscripts give patience in epochs. The first three columns report mean individual OOS $R^2$ (\%). $P$ counts positive scores and $E$ counts fits whose best internal loss occurs at epoch one.
+\end{tabnote}
+\end{table}

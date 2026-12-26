@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\setlength{\tabcolsep}{2.5pt}
+\tbl{Annual re-estimation and the distribution of 60D TSMixer scores.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+Model & HM & Positive & Flips & Seed 42 & Mean & Median & SD & Min. \\
+\colrule
+Fixed & Fixed & 20 & 0 & $7.59$ & $-36.77$ & $-27.09$ & $47.88$ & $-165.43$ \\
+Fixed & Annual & 19 & 1 & $7.76$ & $-36.53$ & $-26.87$ & $47.79$ & $-164.96$ \\
+Annual & Fixed & 17 & 5 & $6.35$ & $-16.51$ & $-15.61$ & $12.57$ & $-33.65$ \\
+Annual & Annual & 18 & 4 & $6.52$ & $-16.30$ & $-15.41$ & $12.55$ & $-33.41$ \\
+\botrule
+\end{tabular*}}
+\label{tab:refits}
+\begin{tabnote}
+Positive counts scores above zero among 40 reference pairs. Flips counts changes in sign relative to fixed models and fixed HM. The final five columns describe 60D TSMixer OOS $R^2$ (\%) across ten seeds. Seed 42 gives the maximum in each row.
+\end{tabnote}
+\end{table}

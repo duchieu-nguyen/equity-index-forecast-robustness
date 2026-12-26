@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Positive return frequencies (\%) and excess directional accuracy (points).}
+{\small%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Forecast & 1D & 5D & 20D & 60D & 120D \\
+\colrule
+HM rate & $53.74$ & $59.40$ & $66.89$ & $74.96$ & $78.05$ \\
+ARIMA & $-3.38$ & $-6.24$ & $-6.39$ & $-4.63$ & $-1.17$ \\
+Ridge & $-2.64$ & $-5.65$ & $-3.60$ & $-2.50$ & $-0.95$ \\
+SVR & $-1.03$ & $-16.37$ & $-0.07$ & $0.00$ & $-12.92$ \\
+XGBoost & $0.07$ & $-0.81$ & $-0.37$ & $0.00$ & $0.00$ \\
+LSTM & $-1.76$ & $-3.89$ & $0.00$ & $0.00$ & $0.00$ \\
+Transformer & $-3.38$ & $-8.00$ & $-14.17$ & $-11.45$ & $-6.75$ \\
+TCN & $-5.80$ & $-10.72$ & $-0.15$ & $-0.15$ & $0.00$ \\
+TSMixer & $-2.57$ & $-5.07$ & $-4.63$ & $-0.15$ & $0.00$ \\
+\botrule
+\end{tabular*}}
+\label{tab:v5}
+\begin{tabnote}
+Add the HM rate to each difference to recover directional accuracy, subject to rounding. Eight model--horizon pairs always forecast a positive sign and have no standardised test.
+\end{tabnote}
+\end{table}

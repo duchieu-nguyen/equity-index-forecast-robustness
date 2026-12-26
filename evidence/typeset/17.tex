@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Which conclusions change when the evaluation is repeated?}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+H & Leader & Retained & Seeds & Benchmarks & Offsets \\
+\colrule
+1D & SVR & 10/10 & 3/4 & 2/8 & --- \\
+5D & Ridge & 10/10 & 2/4 & 6/8 & 4/8 \\
+20D & SVR & 9/10 & 3/4 & 6/8 & 5/8 \\
+60D & TSMixer & 1/10 & 3/4 & 4/8 & 7/8 \\
+120D & TCN & 4/10 & 3/4 & 8/8 & 7/8 \\
+\botrule
+\end{tabular*}}
+\label{tab:v17}
+\begin{tabnote}
+Retained counts panels led by the reference winner. The last three columns count models whose scores take both signs when varying one choice at a time. Seeds covers the four networks. Benchmarks and Offsets use all eight reference forecasts. At 1D only one offset exists.
+\end{tabnote}
+\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{XGBoost settings used for final estimation.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccccccc@{}}
+\toprule
+$h$ & Trees & Rate & Depth & Child & Row & Col. & $\gamma$ & $L_1$ & $L_2$ \\
+\colrule
+1D & 500 & 0.0202 & 6 & 2 & 0.963 & 0.754 & 0.00378 & 0 & 7.72 \\
+5D & 800 & 0.0463 & 9 & 9 & 0.876 & 0.7 & 0.01 & 0 & 23.6 \\
+20D & 900 & 0.105 & 4 & 10 & 0.892 & 0.788 & 0.103 & 5.18e-08 & 14.2 \\
+60D & 100 & 0.128 & 8 & 1 & 0.666 & 0.655 & 1.5 & 0 & 27 \\
+120D & 200 & 0.0237 & 10 & 2 & 0.662 & 0.648 & 4.89 & 0 & 27.5 \\
+\botrule
+\end{tabular*}}
+\label{tab:vA2}
+\begin{tabnote}
+Child denotes minimum child weight. Row and Col. give sampling fractions. Continuous parameters are rounded to three significant figures.
+\end{tabnote}
+\end{table}

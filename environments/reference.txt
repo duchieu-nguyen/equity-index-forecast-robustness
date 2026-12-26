@@ -1,0 +1,19 @@
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.0
+xgboost==3.2.0
+statsmodels==0.15.0
+optuna==5.0.0
+pyarrow==26.0.1
+PyYAML==6.0.3
+filelock==3.14.0
+# Install the recorded torch build separately for the relevant hardware.
+threadpoolctl
+matplotlib
+pytest
+yfinance
+nbformat
+nbconvert
+ipykernel
+tabulate

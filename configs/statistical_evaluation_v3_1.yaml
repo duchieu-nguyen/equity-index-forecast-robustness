@@ -1,0 +1,10 @@
+draws: 9999
+smoke_draws: 199
+seed: 20261223
+lags: [5, 20, 60, 119]
+blocks: [20, 60, 120]
+primary_lag: 20
+primary_block: 60
+alpha: 0.05
+levels: [0.90, 0.95]
+covariance_rtol: 1.0e-12

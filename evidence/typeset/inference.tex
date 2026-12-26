@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering
+\setlength{\tabcolsep}{2.5pt}
+\tbl{Sensitivity of rankings and adjusted decisions across matched specifications.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+Specification & Pos. & Flips & Leads & H1 & CPA & Int. & Block & Roll. \\
+\colrule
+Reference & 20 & 0 & 0 & 1 & 4 & 0 & 7 & 2 \\
+Ridge, expanded & 20 & 0 & 0 & 1 & 4 & 0 & 7 & 2 \\
+SVR, expanded $\tau_0$ & 21 & 1 & 2 & 0 & 3 & 0 & 7 & 1 \\
+SVR, expanded $\tau_1$ & 21 & 1 & 2 & 0 & 3 & 0 & 7 & 1 \\
+XGBoost, scaled & 18 & 2 & 0 & 1 & 4 & 1 & 7 & 2 \\
+LSTM, patience 15 & 20 & 0 & 0 & 1 & 4 & 0 & 7 & 2 \\
+LSTM, patience 30 & 20 & 0 & 0 & 1 & 4 & 0 & 7 & 2 \\
+Annual HM only & 19 & 1 & 0 & 1 & 4 & 0 & 5 & 2 \\
+Annual models only & 17 & 5 & 2 & 1 & 4 & 0 & 7 & 4 \\
+Annual models and HM & 18 & 4 & 2 & 1 & 4 & 0 & 8 & 3 \\
+\botrule
+\end{tabular*}}
+\label{tab:inference}
+\begin{tabnote}
+Pos. and Flips refer to the sign of OOS $R^2$ across 40 pairs. Leads counts horizons with a different leader from the reference. The last five columns count Holm rejections at 5\% using the primary settings. H1 (bootstrap) and interaction cover eight models. Conditional parity, calendar blocks and rolling parity cover 40 pairs. No joint family of 40 squared-error or directional tests yields a rejection in any row.
+\end{tabnote}
+\end{table}

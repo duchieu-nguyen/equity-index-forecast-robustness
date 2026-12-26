@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{H3. Rejections of equal mean skill across calendar blocks at $L=20$.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+Model & $h$ & First & Second & Third & $W$ & Holm $p$ \\
+\colrule
+TSMixer & 120D & $-2.61540$ & $-0.03356$ & $0.30959$ & $11.12$ & $0.0307$ \\
+LSTM & 60D & $-0.32305$ & $0.19023$ & $0.12024$ & $10.56$ & $0.0305$ \\
+Transformer & 60D & $-1.22428$ & $-0.38819$ & $0.35285$ & $20.82$ & $0.0002$ \\
+TCN & 60D & $-0.48182$ & $0.19498$ & $0.27196$ & $12.03$ & $0.0171$ \\
+TSMixer & 60D & $0.18186$ & $-0.09958$ & $0.17247$ & $10.11$ & $0.0320$ \\
+XGBoost & 120D & $-0.00046$ & $0.00072$ & $0.00091$ & $15.92$ & $0.0025$ \\
+TCN & 120D & $-0.05092$ & $0.03641$ & $0.07417$ & $10.08$ & $0.0389$ \\
+TSMixer & 120D & $-0.52798$ & $0.14003$ & $0.30844$ & $16.12$ & $0.0025$ \\
+\botrule
+\end{tabular*}}
+\label{tab:v10}
+\begin{tabnote}
+First row uses validation blocks 2015--16, 2017--18 and 2019--20. The remaining rows use 2021--22, 2023--24 and 2025--26. All means use the HM MSE for the entire corresponding sample. Only the holdout block test omits 42 late-2020 dates.
+\end{tabnote}
+\end{table}

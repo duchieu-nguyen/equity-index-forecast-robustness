@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{H2. Departures from conditional parity at $L=20$.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+Model & $h$ & Low & Normal & High & $W$ & Holm $p$ \\
+\colrule
+Transformer & 1D & $-0.0355$ & $-0.0716$ & $-0.1451$ & $19.82$ & $0.0015$ \\
+ARIMA & 5D & $-0.0131$ & $-0.0552$ & $-0.1628$ & $17.50$ & $0.0039$ \\
+SVR & 5D & $-0.5803$ & $-0.4644$ & $-0.1390$ & $37.66$ & $<0.0001$ \\
+SVR & 120D & $-0.2366$ & $-0.2715$ & $-0.0439$ & $13.09$ & $0.0356$ \\
+\botrule
+\end{tabular*}}
+\label{tab:v7}
+\begin{tabnote}
+Entries are regime means of $\widetilde d$ on the full-holdout HM scale. Negative values favour HM. All four rejections among 40 joint tests are shown. Holm adjustment is within each horizon.
+\end{tabnote}
+\end{table}

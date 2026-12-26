@@ -1,0 +1,95 @@
+# V3.2-B Russell 2000 Preprocessing Configuration (V3-Compatible)
+schema_version: "1.0"
+pipeline_version: "3.2.0"
+market: "RUSSELL2000"
+symbol: "^RUT"
+run_id: "russell2000_v3_2_prep"
+
+paths:
+  raw_market: "Russell2000_Preprocessing_V3_2/03_RAW_DATA/1.0.0_russell2000.csv"
+  raw_sp500: "dataset/1.0.0_sp500.csv"
+  raw_vix: "dataset/1.0.0_vixcls.csv"
+  cleaned_data: "Russell2000_Preprocessing_V3_2/04_CLEANED_DATA/1.1.0_data_cleaning.csv"
+  daily_returns: "Russell2000_Preprocessing_V3_2/05_FEATURES/2.0.0_return.csv"
+  targets_data: "Russell2000_Preprocessing_V3_2/06_TARGETS/2.1.0_target.csv"
+  features_data: "Russell2000_Preprocessing_V3_2/05_FEATURES/2.2.0_feature.csv"
+  processed_dataset: "Russell2000_Preprocessing_V3_2/07_PROCESSED_DATA/3.0.3_val_folds.csv"
+  dtb3: "results/v31_cash/inputs/DTB3.csv"
+  dgs3mo: "results/v31_cash/inputs/DGS3MO.csv"
+
+data:
+  common_start_date: "1990-01-02"
+  common_end_date: "2026-09-28"
+  train_end_date: "2015-06-09"
+  val_start_date: "2015-06-10"
+  val_end_date: "2020-10-30"
+  holdout_start_date: "2020-11-02"
+  holdout_end_date: "2026-04-07"
+  val_folds: 5
+  horizons: ["1D", "5D", "20D", "60D", "120D"]
+  horizon_steps:
+    1D: 1
+    5D: 5
+    20D: 20
+    60D: 60
+    120D: 120
+  features:
+    - Return_lag_1
+    - Return_lag_5
+    - Return_lag_20
+    - Momentum_5D
+    - Momentum_20D
+    - Momentum_60D
+    - Volatility_5D
+    - Volatility_20D
+    - Volatility_60D
+    - VIXCLS
+    - VIX_lag_1
+    - VIX_change_1D
+    - VIX_pct_change_1D
+    - HL_range
+    - OC_return
+    - Volume_change
+  feature_groups:
+    Lagged_Returns: ["Return_lag_1", "Return_lag_5", "Return_lag_20"]
+    Momentum: ["Momentum_5D", "Momentum_20D", "Momentum_60D"]
+    Historical_Volatility: ["Volatility_5D", "Volatility_20D", "Volatility_60D"]
+    VIX: ["VIXCLS", "VIX_lag_1", "VIX_change_1D", "VIX_pct_change_1D"]
+    Intraday: ["HL_range", "OC_return"]
+    Trading_Volume: ["Volume_change"]
+  joint_ablation_groups:
+    Historical_Volatility_VIX: ["Historical_Volatility", "VIX"]
+    Lagged_Returns_Momentum: ["Lagged_Returns", "Momentum"]
+
+regimes:
+  min_history: 252
+  configurations:
+    regime_20_33_67: {window: 20, lower_pct: 33, upper_pct: 67}
+    regime_10_33_67: {window: 10, lower_pct: 33, upper_pct: 67}
+    regime_60_33_67: {window: 60, lower_pct: 33, upper_pct: 67}
+    regime_20_25_75: {window: 20, lower_pct: 25, upper_pct: 75}
+    regime_20_20_80: {window: 20, lower_pct: 20, upper_pct: 80}
+
+calendar_blocks:
+  validation:
+    "2015-2016": ["2015-01-01", "2016-12-31"]
+    "2017-2018": ["2017-01-01", "2018-12-31"]
+    "2019-2020": ["2019-01-01", "2020-12-31"]
+  holdout:
+    "2020-11-12": ["2020-11-01", "2020-12-31"]
+    "2021-2022": ["2021-01-01", "2022-12-31"]
+    "2023-2024": ["2023-01-01", "2024-12-31"]
+    "2025-2026": ["2025-01-01", "2026-04-07"]
+  holdout_h3_excluded_blocks: ["2020-11-12"]
+
+protocol:
+  execution_convention: "after_close"
+  apply_purging: true
+  internal_val_ratio: 0.15
+  inner_cv_splits: 3
+  final_selection_rule: "fold_5"
+  reference_seed: 42
+  optuna_sampler_seed: 42
+  tuning_candidate_seed: 42
+  multiseed_seeds: [42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+

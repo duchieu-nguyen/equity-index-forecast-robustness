@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering
+\setlength{\tabcolsep}{2.5pt}
+\tbl{Portfolio outcomes by horizon and estimation schedule.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+Fit & $h$ & CER leader & CER & HM & Sharpe & Turn. & $>$HM & $>$BH \\
+\colrule
+Fixed & 1 & XGBoost & $6.57$ & $6.11$ & $0.88$ & $5.30$ & 1 & 0 \\
+Fixed & 5 & Transformer & $4.95$ & $6.01$ & $0.72$ & $10.75$ & 0 & 0 \\
+Fixed & 20 & LSTM & $7.11$ & $6.37$ & $0.92$ & $1.71$ & 3 & 0 \\
+Fixed & 60 & TSMixer & $7.41$ & $5.87$ & $1.08$ & $1.81$ & 4 & 0 \\
+Fixed & 120 & ARIMA & $5.40$ & $5.21$ & $0.76$ & $0.97$ & 2 & 0 \\
+Annual & 1 & LSTM & $6.79$ & $5.91$ & $0.84$ & $22.96$ & 2 & 0 \\
+Annual & 5 & Transformer & $8.77$ & $5.84$ & $0.99$ & $9.40$ & 2 & 1 \\
+Annual & 20 & LSTM & $7.24$ & $6.12$ & $0.92$ & $1.55$ & 2 & 0 \\
+Annual & 60 & TSMixer & $7.04$ & $5.62$ & $0.99$ & $1.71$ & 5 & 0 \\
+Annual & 120 & ARIMA & $5.40$ & $5.12$ & $0.75$ & $0.97$ & 4 & 0 \\
+\botrule
+\end{tabular*}}
+\label{tab:allocation}
+\begin{tabnote}
+For each horizon the leader has the highest realised certainty equivalent return (CER) among eight reference forecasts. CER and the corresponding HM value are annual percentages. Turnover is annual one-way volume per unit of wealth. The last columns count forecasts with a higher CER than HM or buy-and-hold (BH). We use staggered mean--variance weights, $\gamma=5$ and a one-way fee of 10 basis points. Annual updates apply to both the candidate and HM. Leaders are identified ex post.
+\end{tabnote}
+\end{table}

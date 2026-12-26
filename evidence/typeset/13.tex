@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{Benchmark sensitivity of the 40 reference comparisons.}
+{\small%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Benchmark & Positive & Flips & Raw & Holm 8 & Holm 40 \\
+\colrule
+Fixed HM & 20 & 0 & 1 & 0 & 0 \\
+Expanding HM & 19 & 1 & 1 & 0 & 0 \\
+Expanding, spaced & 19 & 1 & 1 & 0 & 0 \\
+Rolling 60 & 37 & 17 & 20 & 4 & 0 \\
+Rolling 120 & 33 & 13 & 1 & 0 & 0 \\
+Rolling 252 & 31 & 11 & 2 & 0 & 0 \\
+Zero & 31 & 11 & 4 & 0 & 0 \\
+Direct AR(1) & 15 & 7 & 3 & 0 & 0 \\
+Iterated AR(1) & 21 & 3 & 4 & 0 & 0 \\
+AR(2) & 17 & 5 & 4 & 0 & 0 \\
+AR(p), BIC & 19 & 11 & 4 & 0 & 0 \\
+OLS, lagged return & 19 & 1 & 1 & 0 & 0 \\
+OLS, VIX & 18 & 4 & 0 & 0 & 0 \\
+State mean & 23 & 3 & 3 & 1 & 0 \\
+\botrule
+\end{tabular*}}
+\label{tab:v13}
+\begin{tabnote}
+Positive counts OOS $R^2>0$. Flips count changes of sign from fixed HM. The final columns count one-sided DM--HLN rejections before adjustment, within each horizon and jointly across 40 comparisons per benchmark.
+\end{tabnote}
+\end{table}

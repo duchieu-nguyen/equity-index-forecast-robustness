@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\setlength{\tabcolsep}{3pt}
+\tbl{H3 diagnostic. Rolling departures from parity at $b=60$ and $B=4999$.}
+{\footnotesize%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+Model & $h$ & Min. & Max. & Trough end & Neg. (\%) & Holm $p$ \\
+\colrule
+Transformer & 1D & $-5.67$ & $0.44$ & 2022-12-27 & $87.0$ & $0.0256$ \\
+SVR & 5D & $-5.57$ & $0.77$ & 2024-03-25 & $87.1$ & $0.0208$ \\
+\botrule
+\end{tabular*}}
+\label{tab:v11}
+\begin{tabnote}
+Extrema of the signed statistic over 1111 windows. Neg. is the share below zero. Both rejected series cross zero. The supremum test concerns local parity, distinct from equality of block means.
+\end{tabnote}
+\end{table}
