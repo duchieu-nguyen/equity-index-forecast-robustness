@@ -14,7 +14,7 @@ Use inputs you are authorised to access. Historical snapshots may change after p
 
 Use daily, unadjusted OHLC prices. The source price CSV has Date, Open, High, Low, Close, Adj Close and Volume columns. The VIX file has observation_date and VIXCLS. Use ISO dates. The S&P 500 snapshot ends on 29 September 2026. The common raw sample spans 2 January 1990 through 28 September 2026. The price series use local trading dates. The Treasury and total-return cache format and query windows are defined in src/sensitivity/v31_cash.py.
 
-Run the eight notebooks under src/preprocessing/sp500 in filename order from the `replication/` directory with a Python kernel. Their outputs include dataset/2.0.0_return.csv and dataset/3.0.3_val_folds.csv. The common processed calendar has 9073 dates, split into 6351 training, 1360 validation and 1362 holdout origins. The last signal is 7 April 2026. Labels extend beyond it.
+Use `python fetch_inputs.py --download` to request missing inputs and `python prepare_sp500.py` to run the S&P 500 notebooks. For manual execution, run the eight notebooks under src/preprocessing/sp500 in filename order from the `replication/` directory with a Python kernel. Their outputs include dataset/2.0.0_return.csv and dataset/3.0.3_val_folds.csv. The common processed calendar has 9073 dates, split into 6351 training, 1360 validation and 1362 holdout origins. The last signal is 7 April 2026. Labels extend beyond it.
 
 After supplying the Russell and cash inputs, run the following in order. The preprocessing scripts write local reports and may query providers for additional metadata.
 

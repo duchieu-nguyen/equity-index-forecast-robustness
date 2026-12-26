@@ -12,4 +12,5 @@ keywords:
   - forecast evaluation
   - model selection
   - financial econometrics
-
+repository-code: "https://github.com/duchieu-nguyen/equity-index-forecast-robustness"
+license: MIT

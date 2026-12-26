@@ -1,0 +1,1614 @@
+{
+  "training_v3": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 540,
+    "elapsed_seconds": 225642.85043687426
+  },
+  "v3_2/A_jobs/LSTM__120D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 76.04500243700204
+  },
+  "v3_2/A_jobs/LSTM__1D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 201.66995250600007
+  },
+  "v3_2/A_jobs/LSTM__20D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 266.94811266000215
+  },
+  "v3_2/A_jobs/LSTM__5D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 209.43726449600007
+  },
+  "v3_2/A_jobs/LSTM__60D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 161.1478147439998
+  },
+  "v3_2/A_jobs/TCN__120D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 224.05076703499617
+  },
+  "v3_2/A_jobs/TCN__1D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1871.6669754490104
+  },
+  "v3_2/A_jobs/TCN__20D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1775.3387883900014
+  },
+  "v3_2/A_jobs/TCN__5D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 649.8718647879978
+  },
+  "v3_2/A_jobs/TCN__60D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 659.5215924780059
+  },
+  "v3_2/A_jobs/Transformer__120D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 548.5754014040003
+  },
+  "v3_2/A_jobs/Transformer__1D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 822.6964726179995
+  },
+  "v3_2/A_jobs/Transformer__20D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1812.9609667230015
+  },
+  "v3_2/A_jobs/Transformer__5D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 870.8065910470032
+  },
+  "v3_2/A_jobs/Transformer__60D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 682.8412166889902
+  },
+  "v3_2/A_jobs/TSMixer__120D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 223.48657534999802
+  },
+  "v3_2/A_jobs/TSMixer__1D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 673.7292866490006
+  },
+  "v3_2/A_jobs/TSMixer__20D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 809.9076711820053
+  },
+  "v3_2/A_jobs/TSMixer__5D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 835.7252896350001
+  },
+  "v3_2/A_jobs/TSMixer__60D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 241.56764604799173
+  },
+  "v3_2/B_jobs/ARIMA__120D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": false
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 24.236140532000718
+  },
+  "v3_2/B_jobs/ARIMA__1D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": false
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 29.27778457599834
+  },
+  "v3_2/B_jobs/ARIMA__20D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": false
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 24.583417728000313
+  },
+  "v3_2/B_jobs/ARIMA__5D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": false
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 32.43007514300007
+  },
+  "v3_2/B_jobs/ARIMA__60D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": false
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 29.96536700999968
+  },
+  "v3_2/B_jobs/LSTM__120D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 62.60409952599912
+  },
+  "v3_2/B_jobs/LSTM__1D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 391.9411321530006
+  },
+  "v3_2/B_jobs/LSTM__20D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 46.54672541000036
+  },
+  "v3_2/B_jobs/LSTM__5D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 132.5036936979991
+  },
+  "v3_2/B_jobs/LSTM__60D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 70.22517093999977
+  },
+  "v3_2/B_jobs/Ridge__120D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": false
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 1.1645009330013636
+  },
+  "v3_2/B_jobs/Ridge__1D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": false
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 1.2271564070006207
+  },
+  "v3_2/B_jobs/Ridge__20D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": false
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 1.7074790750011744
+  },
+  "v3_2/B_jobs/Ridge__5D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": false
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 1.0108010620006098
+  },
+  "v3_2/B_jobs/Ridge__60D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": false
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 1.0364537829991605
+  },
+  "v3_2/B_jobs/SVR__120D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 1863.9680000000008
+  },
+  "v3_2/B_jobs/SVR__1D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 3937.5780000000013
+  },
+  "v3_2/B_jobs/SVR__20D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 3256.9990000000007
+  },
+  "v3_2/B_jobs/SVR__5D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 2698.08
+  },
+  "v3_2/B_jobs/SVR__60D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 2430.375000000002
+  },
+  "v3_2/B_jobs/TCN__120D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 785.9751199080056
+  },
+  "v3_2/B_jobs/TCN__1D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1884.1927340009997
+  },
+  "v3_2/B_jobs/TCN__20D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 727.4053156180162
+  },
+  "v3_2/B_jobs/TCN__5D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 427.35617606499
+  },
+  "v3_2/B_jobs/TCN__60D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1138.2422926840154
+  },
+  "v3_2/B_jobs/Transformer__120D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 180.10010736400363
+  },
+  "v3_2/B_jobs/Transformer__1D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1047.357890539999
+  },
+  "v3_2/B_jobs/Transformer__20D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1228.072742647004
+  },
+  "v3_2/B_jobs/Transformer__5D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1222.0757392470005
+  },
+  "v3_2/B_jobs/Transformer__60D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA L4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 22.03
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1235.2880893880001
+  },
+  "v3_2/B_jobs/TSMixer__120D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 509.9936904620008
+  },
+  "v3_2/B_jobs/TSMixer__1D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1049.1740000000063
+  },
+  "v3_2/B_jobs/TSMixer__20D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1115.7866052930003
+  },
+  "v3_2/B_jobs/TSMixer__5D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 1939.0149999999994
+  },
+  "v3_2/B_jobs/TSMixer__60D": {
+    "python": "3.13.16",
+    "processor": "x86_64",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "Tesla T4",
+      "cuda_version": "13.0",
+      "cudnn_version": 92700,
+      "total_vram_gb": 14.56
+    },
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0",
+      "torch": "2.11.0+cu130",
+      "optuna": "5.1.0",
+      "pyarrow": "23.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "4.2.4"
+    },
+    "jobs": 10,
+    "elapsed_seconds": 276.36848740399546
+  },
+  "v3_2/B_jobs/XGBoost__120D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 57.78199999999924
+  },
+  "v3_2/B_jobs/XGBoost__1D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 68.53200000000288
+  },
+  "v3_2/B_jobs/XGBoost__20D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 75.82700000000114
+  },
+  "v3_2/B_jobs/XGBoost__5D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 62.51400000000285
+  },
+  "v3_2/B_jobs/XGBoost__60D": {
+    "python": "3.11.9",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "gpu": {
+      "cuda_available": true,
+      "device_count": 1,
+      "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "cuda_version": "12.4",
+      "cudnn_version": 90100,
+      "total_vram_gb": 8.0
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.2.0",
+      "statsmodels": "0.15.0",
+      "torch": "2.6.0+cu124",
+      "optuna": "5.0.0",
+      "pyarrow": "26.0.1",
+      "PyYAML": "6.0.3",
+      "filelock": "3.14.0"
+    },
+    "jobs": 6,
+    "elapsed_seconds": 55.716999999996915
+  },
+  "v31": {
+    "environment": {
+      "torch": "2.11.0+cu130",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.6.1",
+      "optuna": "5.0.0",
+      "pyarrow": "23.0.1",
+      "scipy": "1.16.3",
+      "xgboost": "3.4.1",
+      "statsmodels": "0.15.0"
+    },
+    "python": "3.13.16",
+    "device": "cuda"
+  }
+}

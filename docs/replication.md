@@ -68,6 +68,7 @@ The local paths, hardware and runtime versions in stored manifests describe the 
 
 ```sh
 python verify.py
+python check_scores.py
 python -m pytest tests/evaluation/test_math_and_edge_cases.py tests/inference/test_statistics.py
 ```
 
