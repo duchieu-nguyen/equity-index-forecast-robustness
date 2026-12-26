@@ -1,3 +1,10 @@
+<!-- Header / Banner UIT -->
+<p align="center">
+  <a href="https://www.uit.edu.vn/" title="Trường Đại học Công nghệ Thông tin - ĐHQG TP.HCM" style="border: none;">
+    <img src="https://i.imgur.com/WmMnSRt.png" alt="Trường Đại học Công nghệ Thông tin | University of Information Technology" width="650">
+  </a>
+</p>
+
 # Equity index forecast robustness
 
 Replication code and results for *How robust are equity index return forecasts? Evidence from the S&P 500 and Russell 2000* by Doan Duc Hieu Nguyen and Phi Long Duong.
