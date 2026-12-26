@@ -58,6 +58,8 @@ For previously merged predictions and their matching frozen inputs use `python -
 
 The module paths in this guide follow the public package layout. Generated output directories and local market input paths retain their historical names to match the archived manifests.
 
+The module paths in this guide follow the public package layout. Generated output directories and local market input paths retain their historical names to match the archived manifests.
+
 The local paths, hardware and runtime versions in stored manifests describe the original runs. Some jobs require those paths or strict configuration hashes to resume. Use a clean output tree for new experiments. The integration tests require prepared inputs. The lightweight evidence checks require only the included files.
 
 ```sh

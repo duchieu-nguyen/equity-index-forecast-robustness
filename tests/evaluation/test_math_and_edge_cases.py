@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import subprocess
 import sys
 import numpy as np
 import pandas as pd
@@ -28,8 +29,20 @@ from src.evaluation.io.loader import EvaluationDataset
 
 def test_independence_no_training_or_torch_imports():
     """Evaluation V3 must never import torch, optuna, or src.training."""
-    for mod in ("torch", "optuna", "src.training"):
-        assert mod not in sys.modules, f"Forbidden module imported in evaluation_v3: {mod}"
+    # Other suites import torch during test collection. Inspect a fresh interpreter.
+    probe = """
+import importlib
+import pkgutil
+import sys
+import src.evaluation as evaluation
+
+for module in pkgutil.walk_packages(evaluation.__path__, evaluation.__name__ + "."):
+    importlib.import_module(module.name)
+for name in ("torch", "optuna", "src.training"):
+    if name in sys.modules:
+        raise RuntimeError(f"Forbidden dependency in evaluation: {name}")
+"""
+    subprocess.run([sys.executable, "-c", probe], check=True)
 
 
 def test_accuracy_edge_cases():

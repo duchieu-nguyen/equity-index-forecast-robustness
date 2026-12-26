@@ -23,4 +23,3 @@ Paths below are relative to [evidence](../evidence/). Historical CSV numbers are
 | Figures | In figures/, main figures 1–6 use 1.pdf, 2.pdf, 3.pdf, 4.pdf, 7.pdf and seed_refit.pdf. Figures D1 and D2 use B1.pdf and 5.pdf. |
 
 Model scores in reference_accuracy and multi_seed_aggregate_metrics are fractions. Multiply by 100 for percentages. Matched delta_skill is the extension minus the original S&P 500 score. CER delta_pp is already in percentage points. Intervals are marginal and Holm families are specific to a test and protocol. The extended selection and Russell panels use sp500_reselection and russell2000 respectively. Missing probabilities denote unavailable tests.
-
