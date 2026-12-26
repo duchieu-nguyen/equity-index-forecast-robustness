@@ -16,7 +16,7 @@ Can a forecast that beats the historical mean in one training run still beat it 
 Download and extract the repository or clone it. From the repository root, run the following command with **Python 3.11 or later**.
 
 ```sh
-python verify.py
+python replication/verify.py
 ```
 
 This offline check uses only the Python standard library. It takes no market data, network access or GPU. Run it before editing the files, as the first step verifies their checksums.
@@ -49,17 +49,14 @@ The [evidence map](docs/evidence.md) matches manuscript tables and figures to fi
 | Directory | Contents |
 | --- | --- |
 | [docs](docs/) | Data sources, replication steps and the map from paper tables to result files |
-| [src](src/) | Preprocessing for each index, training, evaluation, sensitivity analysis, inference and extensions |
-| [configs](configs/) | Experiment settings and frozen design records |
-| [environments](environments/) | Dependencies, software versions and input checksums |
 | [evidence](evidence/) | Model scores, portfolio results, statistical tests, figures and LaTeX tables |
-| [tests](tests/) | Checks organised by the corresponding source module |
+| [replication](replication/) | Source code, configurations, environments, tests and the offline verification script |
 
 ## Reproduce the study
 
 1. Obtain the series listed in [Data and provenance](docs/data.md) and prepare the common forecast calendar.
-2. Review the [recorded environments](environments/recorded.json) and follow the [replication guide](docs/replication.md) for the reference run, sensitivity checks and matched-index experiments.
-3. Compare newly generated outputs with the archived [evidence](evidence/). The [source code](src/), [configurations](configs/) and [tests](tests/) document the implementation.
+2. Review the [recorded environments](replication/environments/recorded.json) and follow the [replication guide](docs/replication.md) for the reference run, sensitivity checks and matched-index experiments.
+3. Compare newly generated outputs with the archived [evidence](evidence/). The [source code](replication/src/), [configurations](replication/configs/) and [tests](replication/tests/) document the implementation.
 
 The public package excludes raw market data, dated prediction stores, training checkpoints, local logs and submission files. Access to third-party data is subject to the providers’ terms.
 

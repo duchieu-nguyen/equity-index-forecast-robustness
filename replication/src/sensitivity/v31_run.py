@@ -1,4 +1,4 @@
-"""Kaggle/local V3.1 coordinator. All paths relative to repository root."""
+"""Kaggle/local V3.1 coordinator. All paths relative to replication directory."""
 import argparse
 import ast
 from pathlib import Path

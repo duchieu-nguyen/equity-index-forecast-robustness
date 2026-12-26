@@ -1,6 +1,6 @@
 """Prospective replay code for a post hoc, paired V3 SVR tolerance sensitivity.
 
-Run from the project root: python -m src.training.svr_sensitivity
+Run from the replication directory: python -m src.training.svr_sensitivity
 Production artifacts are inputs only. No prior-version fit or score is used.
 """
 from __future__ import annotations

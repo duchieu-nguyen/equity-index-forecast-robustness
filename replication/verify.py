@@ -2,7 +2,7 @@
 from pathlib import Path
 import csv, json, hashlib, math, sys
 ROOT=Path(__file__).resolve().parent
-E=ROOT/'evidence'
+E=ROOT.parent/'evidence'
 def check(condition,what):
     if not condition:
         raise ValueError(what)
@@ -23,7 +23,7 @@ def verify():
         check(sum(int(r[c]) for c in ['candidates','outer_validation','holdout','other_refits'])==int(r['total']),r)
     check(sum(int(r['total']) for r in budget)==8914,'Neural fits')
     for name,digest in read(ROOT/'checksums.json').items():
-        check(hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Changed file: '+name)
+        check(hashlib.sha256((ROOT.parent/name).read_bytes()).hexdigest()==digest,'Changed file: '+name)
     print('PASS  Archive checksums')
     base='baseline/reference/reference_accuracy.csv'
     check(len(rows(base))==40 and all(int(r['n'])==1362 for r in rows(base)),'Reference coverage')

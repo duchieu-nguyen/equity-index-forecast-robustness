@@ -30,7 +30,7 @@ def build_parser() -> argparse.ArgumentParser:
         p.add_argument(
             "--config",
             default="configs/training/production.yaml",
-            help="Path to YAML config relative to repo root.",
+            help="Path to YAML config relative to replication directory.",
         )
 
     p_audit = sub.add_parser("audit", help="Run data integrity and leakage audit.")

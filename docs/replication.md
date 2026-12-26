@@ -2,7 +2,11 @@
 
 ## Environments
 
-Use a separate working copy for a fresh run. Preserve the archived evidence. All commands run at the repository root. Git is used for provenance by the statistical runner.
+Use a separate working copy for a fresh run. Preserve the archived evidence. The statistical runner uses Git to record the commit. From the repository root, enter the working directory once before running any commands below.
+
+```sh
+cd replication
+```
 
 The reference experiment used Python 3.11.9 and PyTorch 2.6.0+cu124. The annual and expanded-grid work used Python 3.13.16 and PyTorch 2.11.0+cu130. Install the appropriate torch build separately. The environment files pin recorded core dependencies. Additional notebook and test tools are unpinned.
 
@@ -29,7 +33,7 @@ python -m src.training.svr_sensitivity --workers 2
 python -m src.evaluation.svr_sensitivity
 ```
 
-The results tree holds machine-generated artefacts, while evidence contains the distributed results for comparison. Preserve the reference files through all later stages. The historical configuration under configs/protocol is read as text by the sensitivity coordinator.
+The results tree holds machine-generated artefacts, while ../evidence contains the distributed results for comparison. Preserve the reference files through all later stages. The historical configuration under configs/protocol is read as text by the sensitivity coordinator.
 
 ## Sensitivity and inference
 

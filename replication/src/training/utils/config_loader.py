@@ -12,12 +12,12 @@ import yaml
 
 
 def get_repo_root() -> Path:
-    """Resolve repository root relative to this module (no hardcoded paths)."""
+    """Resolve replication directory relative to this module (no hardcoded paths)."""
     return Path(__file__).resolve().parents[3]
 
 
 def resolve_path(path_str: str | Path, repo_root: Path | None = None) -> Path:
-    """Resolve a path relative to the repository root, enforcing workspace isolation."""
+    """Resolve a path relative to the replication directory, enforcing workspace isolation."""
     root = (repo_root or get_repo_root()).resolve()
     p = Path(path_str)
     resolved = p.resolve() if p.is_absolute() else (root / p).resolve()
@@ -25,7 +25,7 @@ def resolve_path(path_str: str | Path, repo_root: Path | None = None) -> Path:
         resolved.relative_to(root)
     except ValueError as exc:
         raise ValueError(
-            f"Workspace isolation violation: '{resolved}' is outside repo root '{root}'."
+            f"Workspace isolation violation: '{resolved}' is outside replication directory '{root}'."
         ) from exc
     return resolved
 

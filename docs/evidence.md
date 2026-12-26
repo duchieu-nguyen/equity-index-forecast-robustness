@@ -4,12 +4,12 @@ Paths below are relative to [evidence](../evidence/). Historical CSV numbers are
 
 | Article material | Primary files or directories |
 |---|---|
-| 1–2, A1–A4 | ../configs/training/production.yaml, training/configurations, baseline/appendix |
+| 1–2, A1–A4 | ../replication/configs/training/production.yaml, training/configurations, baseline/appendix |
 | 3–4 | baseline/reference/reference_accuracy.csv, baseline/multiseed/seed_summary.csv, baseline/reference/reference_excess_da.csv |
 | 5–10 | baseline/reference, baseline/tables, baseline/multiseed |
 | 11, E1–E4 | economic/portfolios, economic/cash_and_dividends, tables/econ_*.tex, tables/cash_dividends.tex |
 | 12–14, A5 | sensitivity/comparison.csv, sensitivity/svr_tolerance, tables/15.tex |
-| 15–16, C1–C4 | sensitivity/annual_refits, baseline/benchmarks, baseline/appendix, ../configs/evaluation |
+| 15–16, C1–C4 | sensitivity/annual_refits, baseline/benchmarks, baseline/appendix, ../replication/configs/evaluation |
 | 17 | inference/mcs_block_sensitivity.csv, inference/ranking_simultaneous_bounds.csv |
 | 18 | extensions/reselection_vs_baseline.csv, extensions/russell_vs_sp500.csv |
 | 19 | tables/inference.tex, sensitivity/comparison.csv, sensitivity/annual_refits |

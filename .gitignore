@@ -19,3 +19,12 @@ __pycache__/
 /paper/
 /private/
 /Russell2000_Preprocessing_V3_2/
+
+/replication/dataset/
+/replication/results/
+/replication/reports/
+/replication/outputs/
+/replication/output/
+/replication/paper/
+/replication/private/
+/replication/Russell2000_Preprocessing_V3_2/
